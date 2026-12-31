@@ -1,0 +1,393 @@
+# Serial console excerpt from run gpu55 (real-system-boot.log, PL011 debug kernel).
+# Selected line ranges capturing first/second-stage init, apexd, /data, zygote, sys.boot_completed=1.
+
+--- lines 350-470 ---
+[   11.481003] Key type .fscrypt registered
+[   11.481089] Key type fscrypt-provisioning registered
+[   11.512944] Error: swapper/0: fastrpc_device_init: failed to create debugfs root dir
+[   11.526531] hctosys: unable to open rtc device (rtc0)
+[   11.528525] ipa-wan ipa3_wwan_init:4917 ipa3_ctx was not initialized
+[   11.528995] ipa_get_ipc_logbuf:3418 IPA HW is not supported
+[   11.529222] ipa_get_ipc_logbuf_low:3431 IPA HW is not supported
+[   11.530425] RNDIS_IPA module is loaded.
+[   11.533265] ALSA device list:
+[   11.533499]   No soundcards found.
+[   11.540488] uart-pl011 9000000.pl011: no DMA platform data
+[   11.885766] Freeing unused kernel memory: 2048K
+[   12.758897] init: init first stage started!
+[   12.770274] init: Unable to open /lib/modules, skipping module loading.
+[   12.785874] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[   13.345894] init: AVB is not enabled, skip verity setup for '/metadata'
+[   13.373006] init: [libfs_mgr] superblock s_max_mnt_count:65535,/dev/block/by-name/metadata
+[   13.377857] init: [libfs_mgr] Filesystem on /dev/block/by-name/metadata was not cleanly shutdown; state flags: 0x1, incompat feature flags: 0x22c6
+[   13.619149] EXT4-fs (vdc2): recovery complete
+[   13.638022] EXT4-fs (vdc2): mounted filesystem with ordered data mode. Opts: errors=remount-ro
+[   13.645517] init: [libfs_mgr] check_fs(): mount(/dev/block/by-name/metadata,/metadata,ext4)=0: Success
+[   13.852906] init: [libfs_mgr] umount_retry(): unmount(/metadata) succeeded
+[   13.859488] init: [libfs_mgr] Not running /system/bin/e2fsck on /dev/block/vdc2 (executable not in system image)
+[   13.878474] init: [libfs_mgr] fsck on /metadata took 497ms
+[   13.979689] EXT4-fs (vdc2): mounting with "discard" option, but the device does not support discard
+[   13.980040] EXT4-fs (vdc2): mounted filesystem with ordered data mode. Opts: discard
+[   14.147776] EXT4-fs (vdb): mounting with "discard" option, but the device does not support discard
+[   14.148161] EXT4-fs (vdb): mounted filesystem without journal. Opts: barrier=1,discard
+[   14.440398] EXT4-fs (vda): mounted filesystem without journal. Opts: barrier=1
+[   14.600601] init: 12 output lines suppressed due to ratelimiting
+[   14.746946] random: init: uninitialized urandom read (40 bytes read)
+[   15.809612] random: init: uninitialized urandom read (40 bytes read)
+[   16.517282] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[   16.586642] init: Skipping mount of system_ext, system is not dynamic.
+[   16.587395] init: Skipping mount of product, system is not dynamic.
+[   16.590685] init: Opening SELinux policy
+[   16.773546] init: Loading SELinux policy
+[   16.825600] SELinux: 32768 avtab hash slots, 95792 rules.
+[   17.030823] SELinux: 32768 avtab hash slots, 95792 rules.
+[   17.039950] SELinux:  1 users, 4 roles, 3820 types, 0 bools, 1 sens, 1024 cats
+[   17.048021] SELinux:  108 classes, 95792 rules
+[   17.115870] SELinux:  policy capability network_peer_controls=1
+[   17.116210] SELinux:  policy capability open_perms=1
+[   17.116298] SELinux:  policy capability extended_socket_class=1
+[   17.116396] SELinux:  policy capability always_check_network=0
+[   17.116488] SELinux:  policy capability cgroup_seclabel=0
+[   17.116574] SELinux:  policy capability nnp_nosuid_transition=1
+[   17.116771] SELinux:  unknown policy capability 9
+[   17.116849] SELinux:  unknown policy capability 12
+[   17.770224] selinux: SELinux: Loaded file context from:
+[   17.771016] selinux: 		/system/etc/selinux/plat_file_contexts
+[   17.772477] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   17.772780] selinux: 		/product/etc/selinux/product_file_contexts
+[   17.773024] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   17.850387] init: 1 output lines suppressed due to ratelimiting
+[   17.860541] random: init: uninitialized urandom read (40 bytes read)
+[   18.332644] random: init: uninitialized urandom read (40 bytes read)
+[   18.581184] init: init second stage started!
+[   19.131043] selinux: SELinux: Loaded file context from:
+[   19.134454] selinux: 		/system/etc/selinux/plat_file_contexts
+[   19.134928] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   19.135215] selinux: 		/product/etc/selinux/product_file_contexts
+[   19.135441] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   19.135656] selinux: 		/odm/etc/selinux/odm_file_contexts
+[   20.719160] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[   21.055949] init: Overriding previous property 'ro.config.notification_sound':'OnTheHunt.ogg' with new value 'Argon.ogg'
+[   21.057081] init: Overriding previous property 'ro.config.alarm_alert':'Alarm_Classic.ogg' with new value 'Hassium.ogg'
+[   22.568439] hrtimer: interrupt took 34075056 ns
+[   22.636095] random: init: uninitialized urandom read (40 bytes read)
+[   23.122386] random: init: uninitialized urandom read (40 bytes read)
+[   23.583610] init: Parsing file /system/etc/init/mtectrl.rc...
+[   23.588440] init: Parsing file /system/etc/init/netbpfload.rc...
+[   23.594372] init: Parsing file /system/etc/init/netd.rc...
+[   23.600863] init: Parsing file /system/etc/init/odsign.rc...
+[   23.608892] init: Parsing file /system/etc/init/perfetto.rc...
+[   23.626872] init: Parsing file /system/etc/init/pmgd.rc...
+[   23.639289] init: Parsing file /system/etc/init/prefetch.rc...
+[   23.655196] init: Parsing file /system/etc/init/prng_seeder.rc...
+[   23.683041] init: Parsing file /system/etc/init/profcollectd.rc...
+[   23.705092] init: Parsing file /system/etc/init/recovery-persist.rc...
+[   24.769010] cgroup: cgroup2: unknown option "memory_recursiveprot"
+[   26.017360] random: ueventd: uninitialized urandom read (40 bytes read)
+[   26.719946] random: ueventd: uninitialized urandom read (40 bytes read)
+[   26.882271] random: apexd: uninitialized urandom read (40 bytes read)
+[   27.254029] ueventd: ueventd started!
+[   27.384041] selinux: SELinux: Loaded file context from:
+[   27.384343] selinux: 		/system/etc/selinux/plat_file_contexts
+[   27.384469] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   27.384596] selinux: 		/product/etc/selinux/product_file_contexts
+[   27.384743] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   27.384869] selinux: 		/odm/etc/selinux/odm_file_contexts
+[   27.406625] ueventd: Parsing file /system/etc/ueventd.rc...
+[   27.413543] ueventd: Added '/vendor/etc/ueventd.rc' to import list
+[   27.423210] ueventd: Added '/odm/etc/ueventd.rc' to import list
+[   27.708365] random: apexd: uninitialized urandom read (40 bytes read)
+[   29.159428] apexd: Started. subcommand = --bootstrap
+[   29.176710] apexd: File-backed mount is disabled: ro.boot.veritymode=
+[   29.223304] apexd-bootstrap: Scanning /odm/apex for pre-installed ApexFiles
+[   29.228655] apexd-bootstrap: /odm/apex does not exist. Skipping
+[   29.229392] apexd-bootstrap: Scanning /vendor/apex for pre-installed ApexFiles
+[   29.230205] apexd-bootstrap: /vendor/apex does not exist. Skipping
+[   29.230587] apexd-bootstrap: Scanning /product/apex for pre-installed ApexFiles
+[   29.233035] apexd-bootstrap: /product/apex does not exist. Skipping
+[   29.233434] apexd-bootstrap: Scanning /system_ext/apex for pre-installed ApexFiles
+[   29.258832] apexd-bootstrap: Found pre-installed APEX /system_ext/apex/com.android.hardware.biometrics.fingerprint.virtual.apex
+[   34.628586] EXT4-fs (loop0): mounted filesystem without journal. Opts: 
+[   34.629279] EXT4-fs (loop3): mounted filesystem without journal. Opts: 
+[   34.632392] EXT4-fs (loop2): mounted filesystem without journal. Opts: 
+[   34.792569] EXT4-fs (loop1): mounted filesystem without journal. Opts: 
+[   35.049625] apexd-bootstrap: Activated 4 packages. duration=899ms
+[   35.086629] apexd-bootstrap: OnBootstrap done, duration=5868
+[   35.116900] apexd: 46 output lines suppressed due to ratelimiting
+[   35.620023] init: Service 'apexd-bootstrap' (pid 259) exited with status 0 waiting took 9.256000 seconds
+[   35.624555] init: Sending SIGKILL to service 'apexd-bootstrap' (pid 259) process group...
+[   35.666804] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_259
+[   37.418085] init: linkerconfig generated /linkerconfig with mounted APEX modules info
+[   37.455082] init: Command 'perform_apex_config' action=early-init (/system/etc/init/hw/init.rc:92) took 1692ms and succeeded
+[   37.594230] init: processing action (ro.boot.bootchart.enabled= && early-init) from (/system/etc/init/hw/init.rc:113)
+[   37.600037] init: processing action (early-init) from (/init.environ.rc:2)
+[   37.633421] init: processing action (early-init) from (/vendor/etc/init/hw/init.qcom.rc:32)
+[   37.824608] init: Command 'symlink /vendor/firmware_mnt /firmware' action=early-init (/vendor/etc/init/hw/init.qcom.rc:34) took 189ms and failed: symlink() failed: Read-only file system
+
+--- lines 560-600 ---
+[   71.967565] init: starting service 'keymaster-4-0'...
+[   72.059184] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_386
+[   72.253950] init: ... started service 'keymaster-4-0' has pid 386
+[   72.306493] init: Command 'start keymaster-4-0' action=init (/vendor/etc/init/android.hardware.keymaster@4.0-service-qti.rc:2) took 381ms and succeeded
+[   72.316306] init: processing action (init) from (/vendor/etc/init/qseecomd.rc:5)
+[   72.357436] init: starting service 'vendor.qseecomd'...
+[   72.438856] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_387
+[   76.909836] init: ... started service 'bootanim' has pid 390
+[   76.938021] init: Command 'start bootanim' action=late-init (/vendor/etc/init/hw/init.target.rc:203) took 2781ms and succeeded
+[   77.044358] init: starting service 'vendor.hwcomposer-2-4'...
+[   77.169879] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_391
+[   78.088308] init: ... started service 'vendor.hwcomposer-2-4' has pid 391
+[   78.093712] init: Command 'start vendor.hwcomposer-2-4' action=late-init (/vendor/etc/init/hw/init.target.rc:204) took 1086ms and succeeded
+[   78.137342] init: Command 'start vendor.configstore-hal' action=late-init (/vendor/etc/init/hw/init.target.rc:205) took 17ms and failed: service vendor.configstore-hal not found
+[   78.320934] init: starting service 'vendor.qti.hardware.display.allocator'...
+[   78.616318] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_392
+[   80.846953] init: ... started service 'vendor.qti.hardware.display.allocator' has pid 392
+[   84.327243] init: Command 'write /proc/sys/kernel/sched_schedstats 1' action=late-init (/system/etc/init/atrace.rc:10) took 3347ms and succeeded
+[   84.337928] init: Service 'vendor.qseecomd' (pid 387) exited with status 255
+[   84.338483] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 387) process group...
+[   84.374402] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_387
+[   84.420009] init: starting service 'vendor.qseecomd'...
+[   84.495813] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_393
+[   85.036812] init: ... started service 'vendor.qseecomd' has pid 393
+[   87.201387] init: Command 'chmod 0666 /sys/kernel/debug/tracing/events/devfreq/devfreq_frequency/enable' action=late-init (/system/etc/init/atrace.rc:70) took 61ms and succeeded
+[   88.906936] init: Command 'chmod 0666 /sys/kernel/tracing/events/lowmemorykiller/enable' action=late-init (/system/etc/init/atrace.rc:119) took 1059ms and succeeded
+[   89.661124] init: Command 'chmod 0666 /sys/kernel/tracing/events/clk/clk_disable/enable' action=late-init (/system/etc/init/atrace.rc:179) took 51ms and succeeded
+[   92.632501] init: Command 'copy /system/etc/ftrace_synthetic_events.conf /sys/kernel/tracing/synthetic_events' action=late-init (/system/etc/init/atrace.rc:290) took 39ms and failed: Could not write to output file '/sys/kernel/tracing/synthetic_events': open() failed: Permission denied
+[   92.694279] init: Command 'copy /system/etc/ftrace_synthetic_events.conf /sys/kernel/debug/tracing/synthetic_events' action=late-init (/system/etc/init/atrace.rc:291) took 32ms and failed: Could not write to output file '/sys/kernel/debug/tracing/synthetic_events': open() failed: No such file or directory
+[   92.843214] init: processing action (ro.boot.fastboot.boottrace= && late-init) from (/system/etc/init/atrace.rc:309)
+[   92.962570] init: Command 'write /sys/kernel/tracing/tracing_on 0' action=ro.boot.fastboot.boottrace= && late-init (/system/etc/init/atrace.rc:311) took 60ms and succeeded
+[   92.965639] init: processing action (late-init) from (/vendor/etc/init/zz-ginkgo-debug.rc:19)
+[   93.263716] init: File /system/bin/sh (labeled "u:object_r:shell_exec:s0") has incorrect label or no domain transition from u:r:init:s0 to another SELinux domain defined. Have you configured your service correctly? https://source.android.com/security/selinux/device-policy#label_new_services_and_address_denials
+[   93.265149] init: starting service 'ginkgo-logdump'...
+[   93.394110] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_396
+[   93.865911] init: ... started service 'ginkgo-logdump' has pid 396
+[   94.673515] init: processing action (early-fs) from (/system/etc/init/hw/init.rc:600)
+[   94.766326] init: starting service 'vold'...
+[   94.856664] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_399
+[   95.496606] init: ... started service 'vold' has pid 399
+[   95.498003] init: Command 'start vold' action=early-fs (/system/etc/init/hw/init.rc:602) took 748ms and succeeded
+
+--- lines 705-770 ---
+[  146.668778] init: service 'keymaster-4-0' requested start, but it is already running (flags: 4, pid: 386, started 74493ms ago)
+[  146.693381] init: Command 'class_start early_hal' action=late-fs (/system/etc/init/hw/init.rc:691) took 3604ms and succeeded
+[  146.705051] init: processing action (late-fs) from (/system/etc/init/hw/init.rc:694)
+[  146.955163] init: Command 'setprop bootreceiver.enable 0' action=late-fs (/system/etc/init/hw/init.rc:695) took 245ms and succeeded
+[  146.977466] init: processing action (late-fs) from (/vendor/etc/init/hw/init.target.rc:47)
+[  147.004818] init: service 'servicemanager' requested start, but it is already running (flags: 2084, pid: 373, started 93476ms ago)
+[  147.032247] init: service 'surfaceflinger' requested start, but it is already running (flags: 4, pid: 389, started 73516ms ago)
+[  147.073121] init: service 'bootanim' requested start, but it is already running (flags: 134, pid: 390, started 72674ms ago)
+[  147.079255] init: processing action (late-fs) from (/vendor/etc/init/hw/init.target.rc:197)
+[  150.756310] servicemanager: Caller(pid=446,uid=1000,sid=u:r:system_suspend:s0) Found android.system.suspend.ISystemSuspend/default in framework VINTF manifest.
+[  150.837651] servicemanager: Caller(pid=389,uid=1000,sid=u:r:surfaceflinger:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[  151.016315] EXT4-fs (vdc4): recovery complete
+[  151.036112] EXT4-fs (vdc4): mounted filesystem with ordered data mode. Opts: errors=remount-ro
+[  151.174975] EXT4-fs (vdc4): errors=remount-ro for active namespaces on umount 0
+[  153.245474] init: [libfs_mgr] umount_retry(): unmount(/data) succeeded
+[  153.249672] init: [libfs_mgr] Running /system/bin/e2fsck on /dev/block/vdc4
+[  153.250404] servicemanager: Caller(pid=389,uid=1000,sid=u:r:surfaceflinger:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[  155.817049] e2fsck: e2fsck 1.47.2 (1-Jan-2025)
+[  155.975094] e2fsck: Pass 1: Checking inodes, blocks, and sizes
+[  157.658671] servicemanager: Caller(pid=447,uid=1017,sid=u:r:keystore:s0) Found android.system.keystore2.IKeystoreService/default in framework VINTF manifest.
+[  159.129407] e2fsck: Pass 2: Checking directory structure
+[  159.560180] servicemanager: Caller(pid=389,uid=1000,sid=u:r:surfaceflinger:s0) Could not find android.hardware.graphics.composer3.IComposer/default in the VINTF manifest. No alternative instances declared in VINTF.
+[  159.869878] servicemanager: Caller(pid=391,uid=1000,sid=u:r:hal_graphics_composer_default:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[  160.493317] e2fsck: Pass 3: Checking directory connectivity
+[  160.494004] e2fsck: Pass 4: Checking reference counts
+[  160.537110] e2fsck: Pass 5: Checking group summary information
+[  160.628700] e2fsck: /dev/block/bootdevice/by-name/userdata: 3262/262144 files (2.7% non-contiguous), 138246/262144 blocks
+[  160.710678] init: [libfs_mgr] fsck on /data took 13122ms
+[  160.973457] EXT4-fs (vdc4): mounting with "discard" option, but the device does not support discard
+[  160.973725] EXT4-fs (vdc4): mounted filesystem with ordered data mode. Opts: discard
+[  160.980813] init: [libfs_mgr] __mount(source=/dev/block/bootdevice/by-name/userdata,target=/data,type=ext4)=0: Success
+[  161.306026] init: Command 'mount_all /vendor/etc/fstab.qcom --late' action=late-fs (/vendor/etc/init/hw/init.target.rc:198) took 14214ms and succeeded
+[  161.334545] init: Service 'bootanim' (pid 390) exited with status 0 oneshot service took 86.920998 seconds in background
+[  161.338998] init: Sending SIGKILL to service 'bootanim' (pid 390) process group...
+[  161.378563] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1003/pid_390
+[  161.626900] init: Service 'vendor.qseecomd' (pid 442) exited with status 255
+[  161.635478] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 442) process group...
+[  161.710513] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_442
+[  162.018570] init: processing action (late-fs) from (/vendor/etc/init/android.hardware.power-service.lineage-libperfmgr.rc:7)
+[  166.719000] libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[  166.742367] vdc: Waited 0ms for vold
+[  166.759023] init: Service 'vendor.qseecomd' (pid 482) exited with status 255
+[  166.763351] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 482) process group...
+[  166.775256] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_482
+[  166.785138] servicemanager: Caller(pid=399,uid=0,sid=u:r:vold:s0) Could not find android.hardware.boot.IBootControl/default in the VINTF manifest. No alternative instances declared in VINTF.
+[  167.042372] vold: Error getting bootctrl v1.0 module.
+[  167.214193] init: Service 'exec 5 (/system/bin/vdc checkpoint prepareCheckpoint)' (pid 488) exited with status 0 waiting took 3.483000 seconds
+[  167.226769] init: Sending SIGKILL to service 'exec 5 (/system/bin/vdc checkpoint prepareCheckpoint)' (pid 488) process group...
+[  167.262827] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_488
+[  167.505309] init: Command 'mkdir /data/vendor/tombstones 0771 root root' action=post-fs-data (/system/etc/init/hw/init.rc:735) took 89ms and succeeded
+[  167.550116] init: starting service 'tombstoned'...
+[  167.580937] init: Created socket '/dev/socket/tombstoned_crash', mode 666, user 1000, group 1000
+[  167.616110] init: Created socket '/dev/socket/tombstoned_intercept', mode 666, user 1000, group 1000
+[  168.636143] servicemanager: Caller(pid=480,uid=0,sid=u:r:hal_power_default:s0) Found android.hardware.power.IPower/default in device VINTF manifest.
+[  170.901262] logd: logd reinit
+[  170.924555] logd: FrameworkListener: read() failed (Connection reset by peer)
+[  171.953224] apexd: Started. subcommand = (null)
+[  171.970378] apexd: File-backed mount is disabled: ro.boot.veritymode=
+[  172.149317] libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[  172.166041] apexd: Scanning /odm/apex for pre-installed ApexFiles
+[  172.167855] apexd: /odm/apex does not exist. Skipping
+[  172.168491] apexd: Scanning /vendor/apex for pre-installed ApexFiles
+[  172.169315] apexd: /vendor/apex does not exist. Skipping
+[  172.169842] apexd: Scanning /product/apex for pre-installed ApexFiles
+[  172.170827] apexd: /product/apex does not exist. Skipping
+[  172.171334] apexd: Scanning /system_ext/apex for pre-installed ApexFiles
+
+--- lines 880-925 ---
+[  198.607651] EXT4-fs (dm-33): mounted filesystem without journal. Opts: 
+[  199.148528] EXT4-fs (dm-34): mounted filesystem without journal. Opts: 
+[  199.432140] EXT4-fs (loop39): mounted filesystem without journal. Opts: 
+[  199.694230] EXT4-fs (loop40): mounted filesystem without journal. Opts: 
+[  200.327502] EXT4-fs (loop41): mounted filesystem without journal. Opts: 
+[  200.655632] init: Service 'vendor.qseecomd' (pid 641) exited with status 255
+[  200.656757] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 641) process group...
+[  200.666237] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_641
+[  200.718379] EXT4-fs (loop42): mounted filesystem without journal. Opts: 
+[  200.760127] init: starting service 'vendor.qseecomd'...
+[  200.940504] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_699
+[  201.004908] apexd: Activated 39 packages. duration=26867ms
+[  201.057311] apexd: OnStart done, duration=27320
+[  201.064333] libbinder.AidlLazyServiceRegistrar: Registering service apexservice
+[  201.072128] init: ... started service 'vendor.qseecomd' has pid 699
+[  201.294807] apexd: Marking APEXd as activated
+[  201.369982] init: Wait for property 'apexd.status=activated' took 15653ms
+[  201.408331] servicemanager: Notifying apexservice they do (previously: don't) have clients when service is guaranteed to be in use
+[  201.467249] libbinder.AidlLazyServiceRegistrar: Process has 1 (of 1 available) client(s) in use after notification apexservice has clients: 1
+[  201.467935] libbinder.AidlLazyServiceRegistrar: Shutdown prevented by forcePersist override flag.
+[  201.537872] apexd: getActivePackages received by ApexService
+[  203.049176] libbinder.Binder: Binder transaction to android.apex.IApexService, function: getActivePackages, code: 7, took 1522ms. Data bytes: 68 Reply bytes: 12468 Flags: 16
+[  203.952854] servicemanager: Notifying apexservice they don't (previously: do) have clients when we now have no record of a client
+[  203.973923] libbinder.AidlLazyServiceRegistrar: Process has 0 (of 1 available) client(s) in use after notification apexservice has clients: 0
+[  203.975474] libbinder.AidlLazyServiceRegistrar: Shutdown prevented by forcePersist override flag.
+[  204.463256] init: Parsing file /apex/com.android.adbd/etc/init.rc...
+[  204.546663] init: Parsing file /apex/com.android.art/etc/init.rc...
+[  204.647247] init: Parsing file /apex/com.android.configinfrastructure/etc/com.android.configinfrastrcture.init.rc...
+[  207.305472] SELinux: avc:  denied  { find } for pid=704 uid=0 name=apexservice scontext=u:r:init:s0 tcontext=u:object_r:apex_service:s0 tclass=service_manager permissive=1
+[  207.307588] servicemanager: Notifying apexservice they do (previously: don't) have clients when service is guaranteed to be in use
+[  207.320245] libbinder.AidlLazyServiceRegistrar: Process has 1 (of 1 available) client(s) in use after notification apexservice has clients: 1
+[  207.328618] libbinder.AidlLazyServiceRegistrar: Shutdown prevented by forcePersist override flag.
+[  208.906281] servicemanager: Notifying apexservice they don't (previously: do) have clients when we now have no record of a client
+[  208.946140] libbinder.AidlLazyServiceRegistrar: Process has 0 (of 1 available) client(s) in use after notification apexservice has clients: 0
+[  208.947346] libbinder.AidlLazyServiceRegistrar: Shutdown prevented by forcePersist override flag.
+[  211.468781] init: linkerconfig generated /linkerconfig with mounted APEX modules info
+[  211.474217] init: Command 'perform_apex_config' action=post-fs-data (/system/etc/init/hw/init.rc:1075) took 10076ms and succeeded
+[  211.476717] init: Service 'vendor.qseecomd' (pid 699) exited with status 255
+[  211.477477] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 699) process group...
+[  211.497898] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_699
+[  211.563405] init: starting service 'system_aconfigd_socket_service'...
+[  211.570641] init: Created socket '/dev/socket/aconfigd_system', mode 666, user 1000, group 1000
+[  211.627689] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_712
+[  211.848253] init: ... started service 'system_aconfigd_socket_service' has pid 712
+[  211.858208] init: Command 'start system_aconfigd_socket_service' action=post-fs-data (/system/etc/init/hw/init.rc:1077) took 291ms and succeeded
+[  216.676069] init: Service 'system_aconfigd_socket_service' (pid 712) exited with status 0 oneshot service took 5.059000 seconds in background
+
+--- lines 1040-1060 ---
+[  258.768924] init: Sending SIGKILL to service 'exec 10 (/system/bin/mount -o bind /vendor/etc/ginkgo/libservice-connectivity.so /apex/com.android.tethering/lib64/libservice-connectivity.so)' (pid 756) process group...
+[  258.790494] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_756
+[  258.837096] init: starting service 'statsd'...
+[  258.862061] init: Created socket '/dev/socket/statsdw', mode 222, user 1066, group 1066
+[  258.903249] servicemanager: Notifying apexservice they don't (previously: do) have clients when we now have no record of a client
+[  258.916902] libbinder.AidlLazyServiceRegistrar: Process has 0 (of 1 available) client(s) in use after notification apexservice has clients: 0
+[  258.917556] libbinder.AidlLazyServiceRegistrar: Shutdown prevented by forcePersist override flag.
+[  258.969787] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1066
+[  259.678812] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1066/pid_764
+[  259.955245] init: ... started service 'statsd' has pid 764
+[  259.957947] init: Command 'start statsd' action=zygote-start (/system/etc/init/hw/init.rc:1141) took 1150ms and succeeded
+[  259.973317] init: starting service 'zygote'...
+[  263.820322] init: Command 'chown system usb /config/usb_gadget/g1/strings/0x409/product' action=zygote-start (/vendor/etc/init/hw/init.qcom.usb.rc:72) took 116ms and succeeded
+[  264.041030] Mass Storage Function, version: 2009/09/11
+[  264.055295] LUN: removable file: (no medium)
+[  264.187741] init: Command 'mkdir /config/usb_gadget/g1/functions/mass_storage.0 0770 system usb' action=zygote-start (/vendor/etc/init/hw/init.qcom.usb.rc:74) took 244ms and succeeded
+[  264.663032] init: Command 'mkdir /config/usb_gadget/g1/functions/mtp.gs0 0770 system usb' action=zygote-start (/vendor/etc/init/hw/init.qcom.usb.rc:75) took 452ms and succeeded
+[  264.960521] init: Command 'mkdir /config/usb_gadget/g1/functions/accessory.gs2 0770 system usb' action=zygote-start (/vendor/etc/init/hw/init.qcom.usb.rc:77) took 114ms and succeeded
+[  265.044673] init: Command 'mkdir /config/usb_gadget/g1/functions/audio_source.gs3 0770 system usb' action=zygote-start (/vendor/etc/init/hw/init.qcom.usb.rc:78) took 64ms and succeeded
+[  265.357913] init: Command 'mkdir /config/usb_gadget/g1/functions/midi.gs5 0770 system usb' action=zygote-start (/vendor/etc/init/hw/init.qcom.usb.rc:79) took 227ms and succeeded
+[  265.573531] file system registered
+
+--- lines 4290-4325 ---
+[ 3089.357284] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3089.381275] servicemanager: Caller(pid=1324,uid=1000,sid=u:r:system_server:s0) Could not find vendor.lineage.livedisplay.ISunlightEnhancement/default in the VINTF manifest. No alternative instances declared in VINTF.
+[ 3089.434797] servicemanager: Caller(pid=1324,uid=1000,sid=u:r:system_server:s0) Could not find vendor.lineage.livedisplay.IPictureAdjustment/default in the VINTF manifest. No alternative instances declared in VINTF.
+[ 3090.660502] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3091.557583] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3091.944496] libbinder.AidlLazyServiceRegistrar: Process has 1 (of 1 available) client(s) in use after notification apexservice has clients: 1
+[ 3091.989929] apexd: markBootCompleted() received by ApexService
+[ 3092.103575] libbinder.AidlLazyServiceRegistrar: Shutdown prevented by forcePersist override flag.
+[ 3093.300871] binder: release 4741:4741 transaction 48757 in, still active
+[ 3093.303204] binder: send failed reply for transaction 48757 to 2823:2967
+[ 3093.555069] init: Service 'vendor-qti-media-c2-hal-1-0' (pid 4741) received SIGSYS
+[ 3093.557068] init: Sending SIGKILL to service 'vendor-qti-media-c2-hal-1-0' (pid 4741) process group...
+[ 3093.573458] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1046/pid_4741
+[ 3093.676201] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3093.797012] init: processing action (sys.boot_completed=1) from (/system/etc/init/hw/init.rc:1285)
+[ 3093.817647] init: starting service 'vendor-qti-media-c2-hal-1-0'...
+[ 3094.155167] apexd: Deleting unused dm device com.android.i18n
+[ 3094.310716] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1046/pid_4878
+[ 3095.313012] init: ... started service 'vendor-qti-media-c2-hal-1-0' has pid 4878
+[ 3095.957132] init: starting service 'exec 42 (/bin/rm -rf /data/per_boot)'...
+[ 3096.013310] apexd: Deleting unused dm device com.android.runtime
+[ 3096.639795] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_4884
+[ 3097.107182] apexd: Deleting unused dm device com.android.hardware.biometrics.fingerprint.virtual
+[ 3097.278148] init: ... started service 'exec 42 (/bin/rm -rf /data/per_boot)' has pid 4884
+[ 3097.311318] init: SVC_EXEC service 'exec 42 (/bin/rm -rf /data/per_boot)' pid 4884 (uid 1000 gid 1000+0 context default) started; waiting...
+[ 3097.371180] init: Command 'exec - system system -- /bin/rm -rf /data/per_boot' action=sys.boot_completed=1 (/system/etc/init/hw/init.rc:1288) took 1660ms and succeeded
+[ 3097.648743] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3097.796652] apexd: Deleting unused dm device com.android.rkpd
+[ 3097.937789] logd: Skipping entries from slow reader, pid 514, fd 0, from LogBuffer::Prune()
+[ 3098.004316] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3098.079299] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3098.185653] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3098.348895] logd: Skipping entries from slow reader, pid 516, fd 11, from LogBuffer::Prune()
+[ 3098.873024] apexd: Deleting unused dm device com.android.healthfitness
+[ 3099.329588] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3100.906968] apexd: Failed waiting for /dev/block/mapper/by-uuid/1b29628b-4c92-457a-bdad-cd931af801f3 to be deleted
+
+--- lines 4370-4415 ---
+[ 3125.210659] init: processing action (sys.boot_completed=1) from (/vendor/etc/init/hw/init.qcom.rc:405)
+[ 3125.397318] Boot completed 
+[ 3125.502222] init: Command 'write /dev/kmsg Boot completed ' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.qcom.rc:406) took 270ms and succeeded
+[ 3125.586763] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3125.798610] init: Command 'write /sys/block/dm-0/queue/read_ahead_kb 512' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.qcom.rc:408) took 87ms and succeeded
+[ 3126.075299] init: Command 'chown media audio /sys/kernel/wcd_cpe0/fw_name' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.qcom.rc:412) took 150ms and succeeded
+[ 3126.403088] init: Command 'setprop lmkd.reinit 1' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.qcom.rc:414) took 296ms and succeeded
+[ 3129.429426] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3129.690103] init: starting service 'qti-testscripts'...
+[ 3131.989103] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_4974
+[ 3133.965692] init: ... started service 'qti-testscripts' has pid 4974
+[ 3133.967591] init: Command 'start qti-testscripts' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.qcom.rc:550) took 4368ms and succeeded
+[ 3134.030551] init: Service 'vendor.qseecomd' (pid 4902) exited with status 255
+[ 3134.033690] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 4902) process group...
+[ 3134.224671] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_4902
+[ 3134.494226] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3134.514534] init: processing action (sys.boot_completed=1) from (/vendor/etc/init/hw/init.target.rc:53)
+[ 3134.628000] init: Command 'write /sys/block/sda/queue/nr_requests 128' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.target.rc:55) took 102ms and succeeded
+[ 3134.664742] init: starting service 'vendor.qseecomd'...
+[ 3135.255451] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_4983
+[ 3136.892492] init: ... started service 'vendor.qseecomd' has pid 4983
+[ 3136.911133] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3137.058568] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3137.138610] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3137.519858] init: Command 'write /proc/sys/vm/dirty_expire_centisecs 3000' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.target.rc:63) took 237ms and succeeded
+[ 3139.549524] init: Command 'write /dev/stune/foreground/schedtune.boost 0' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.target.rc:76) took 257ms and succeeded
+[ 3139.852296] init: Command 'write /dev/stune/schedtune.prefer_idle 0' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.target.rc:77) took 103ms and succeeded
+[ 3139.860059] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3140.071476] init: Command 'write /dev/stune/schedtune.prefer_high_cap 0' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.target.rc:78) took 113ms and failed: Unable to write to file '/dev/stune/schedtune.prefer_high_cap': open() failed: Permission denied
+[ 3140.304719] init: Command 'write /dev/stune/schedtune.boost 0' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.target.rc:79) took 160ms and succeeded
+[ 3140.974710] init: Command 'write /dev/stune/top-app/schedtune.prefer_high_cap 0' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.target.rc:81) took 559ms and failed: Unable to write to file '/dev/stune/top-app/schedtune.prefer_high_cap': open() failed: Permission denied
+[ 3140.978061] init: Control message: Could not find 'android.hardware.media.c2@1.0::IComponentStore/default' for ctl.interface_start from pid: 374 (/system/system_ext/bin/hwservicemanager)
+[ 3141.207404] init: Command 'write /dev/stune/top-app/schedtune.boost 10' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.target.rc:82) took 64ms and succeeded
+[ 3141.343697] init: processing action (sys.boot_completed=1) from (/vendor/etc/init/hw/init.target.rc:382)
+[ 3141.882200] init: [libfs_mgr] mmd is recommended to set up zram over swapon_all command with fstab entry.
+[ 3144.564846] zram0: detected capacity change from 0 to 3221225472
+[ 3150.294616] logd: Skipping entries from slow reader, pid 516, fd 11, from LogBuffer::Prune()
+[ 3168.535711] mkswap: Swapspace size: 3145724k, UUID=095b253c-c13e-4e17-b385-fdcb9fe48cc3
+[ 3168.686740] Adding 3145724k swap on /dev/block/zram0.  Priority:-2 extents:1 across:3145724k SS
+[ 3168.755274] init: Command 'swapon_all /vendor/etc/fstab.zram' action=sys.boot_completed=1 (/vendor/etc/init/hw/init.target.rc:396) took 27231ms and succeeded
+[ 3168.834681] init: Service 'qti-testscripts' (pid 4974) exited with status 127 oneshot service took 37.582001 seconds in background
+[ 3168.840709] init: Sending SIGKILL to service 'qti-testscripts' (pid 4974) process group...
+[ 3169.328634] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_4974
+[ 3169.715898] init: Service 'vendor.qseecomd' (pid 4983) exited with status 255
+[ 3169.720770] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 4983) process group...
+[ 3170.320440] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_4983

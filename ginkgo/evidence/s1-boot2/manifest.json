@@ -1,0 +1,385 @@
+{
+  "schema": "ginkgo-firmware-manifest-v1",
+  "generated_utc": "2026-12-29T15:56:42Z",
+  "source": "<private-dump>/stage-boot2",
+  "file_count": 4,
+  "files": [
+    {
+      "name": "boot.img",
+      "size": 67108864,
+      "sha256": "305239e9ae286966e8a5164ea13ace3d7192159f088058fed8416be37a83e348",
+      "format": "android-boot-v2",
+      "header": {
+        "page_size": 4096,
+        "os_version": {
+          "raw": "0x220001ac",
+          "android": "17.0.0",
+          "year": 2026,
+          "month": 12
+        },
+        "kernel_addr": "0x8000",
+        "ramdisk_addr": "0x1000000",
+        "second_addr": "0x0",
+        "tags_addr": "0x100",
+        "dtb_addr": "0x0",
+        "cmdline": "console=null androidboot.hardware=qcom androidboot.console=ttyMSM0 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 swiotlb=1 loop.max_part=7 cgroup.memory=nokmem,nosocket buildvariant=user androidboot.init_fatal_reboot_target=recovery androidboot.boot_devices=soc/4744000.sdhci",
+        "extra_cmdline": ""
+      },
+      "sections": {
+        "kernel": {
+          "offset": 4096,
+          "size": 19559877,
+          "sha256": "a116cc6bf9feb224de3cbc2724de69fb0f2a96d84fb46ef7b560ecd921763460"
+        },
+        "ramdisk": {
+          "offset": 19566592,
+          "size": 1609304,
+          "sha256": "d1b2d1c18a2c856646f067cfba34eef50d196bf87b058995e54b26f6f71af265"
+        }
+      },
+      "kernel": {
+        "compression": "gzip",
+        "raw_size": 19559877,
+        "raw_sha256": "a116cc6bf9feb224de3cbc2724de69fb0f2a96d84fb46ef7b560ecd921763460",
+        "size": 50749464,
+        "sha256": "560070e452b5db0ecefbad665f75256ad56f639a0e191dc9d1df45e3fe3f31d6",
+        "arm64_image_header": {
+          "text_offset": "0x80000",
+          "image_size": "0x3401000",
+          "flags": "0xa",
+          "magic": "ARMd"
+        },
+        "ikconfig": {
+          "offset": 36011456,
+          "compressed_end": 36046871,
+          "config_size": 157985,
+          "sha256": "db5d2a36f04ec31739057eddb59268dce9f60ea62ec31af5e6b5162b231d7c15",
+          "banner": "Linux/arm64 4.14.357-openela Kernel Configuration",
+          "selected": {
+            "CONFIG_ARM64_PAGE_SHIFT": "12",
+            "CONFIG_SMP": "y",
+            "CONFIG_IKCONFIG": "y",
+            "CONFIG_ARCH_QCOM": "y",
+            "CONFIG_ARM64_VA_BITS": "39",
+            "CONFIG_NR_CPUS": "8",
+            "CONFIG_HZ": "100",
+            "CONFIG_CMDLINE": "\"cgroup_disable=pressure\"",
+            "CONFIG_SERIAL_MSM_GENI": "y",
+            "CONFIG_ARM_ARCH_TIMER": "y",
+            "CONFIG_ARM_GIC_V3": "y",
+            "CONFIG_ARM_PSCI_FW": "y",
+            "CONFIG_DEBUG_INFO": "y",
+            "CONFIG_SECURITY_SELINUX": "y"
+          }
+        }
+      },
+      "ramdisk": {
+        "compression": "gzip",
+        "raw_size": 1609304,
+        "raw_sha256": "d1b2d1c18a2c856646f067cfba34eef50d196bf87b058995e54b26f6f71af265",
+        "size": 3585792,
+        "sha256": "32adabb3615e75b05490196f3321c165fe74e11af14587d24c30491b8913822f",
+        "cpio_entries": 12,
+        "cpio_first": [
+          "debug_ramdisk",
+          "dev",
+          "init",
+          "metadata",
+          "mnt",
+          "proc",
+          "second_stage_resources",
+          "sys",
+          "system",
+          "system/etc",
+          "system/etc/fstab.qcom",
+          "TRAILER!!!"
+        ]
+      },
+      "section_summary": "kernel 19559877 B gzip->50749464 B; ramdisk 1609304 B gzip->3585792 B cpio(12); dtb_size=0",
+      "summary": "kernel 19559877 B gzip->50749464 B; ramdisk 1609304 B gzip->3585792 B cpio(12); dtb_size=0"
+    },
+    {
+      "name": "dtbo.img",
+      "size": 25165824,
+      "sha256": "e4e8c2af0d0be81c8908af127d008982b271a60a37b20582b547eab7aa45ab46",
+      "format": "android-dtbo-table",
+      "total_size": 342469,
+      "header_size": 32,
+      "entry_size": 32,
+      "entry_count": 1,
+      "entries_offset": "0x20",
+      "page_size": 4096,
+      "version": 0,
+      "entries": [
+        {
+          "index": 0,
+          "dt_size": 342405,
+          "dt_offset": "0x40",
+          "id": "0x0",
+          "rev": "0x0",
+          "custom": [
+            "0x0",
+            "0x0",
+            "0x0",
+            "0x0"
+          ],
+          "sha256": "a542363a17d4c494d5e487d962b66a1ac3df257bf12b85e4bbea1a5ac4e15f7e",
+          "file": "dtbo/dtbo-0.dtb",
+          "fdt": {
+            "version": 17,
+            "properties": {},
+            "model": "IDP",
+            "compatible": [
+              "qcom,trinket-idp",
+              "qcom,trinket",
+              "qcom,idp"
+            ],
+            "qcom,msm-id": [
+              "0x18a",
+              "0x10000"
+            ],
+            "qcom,board-id": [
+              "0x22",
+              "0x0"
+            ]
+          },
+          "dts": "dtbo/dtbo-0.dts"
+        }
+      ],
+      "models": [
+        "IDP"
+      ],
+      "section_summary": "1 overlay(s): 0=IDP",
+      "summary": "1 overlay(s): 0=IDP"
+    },
+    {
+      "name": "vbmeta.img",
+      "size": 65536,
+      "sha256": "083a32f1944a4b56a9474fe22d867dfa1fcc968fe180698503c5c88ff813e4c4",
+      "format": "avb-vbmeta",
+      "required_libavb": "1.0",
+      "authentication_data_size": 576,
+      "auxiliary_data_size": 3072,
+      "algorithm": "SHA256_RSA4096",
+      "hash": {
+        "offset": 0,
+        "size": 32
+      },
+      "signature": {
+        "offset": 32,
+        "size": 512
+      },
+      "public_key": {
+        "offset": 2000,
+        "size": 1032
+      },
+      "public_key_metadata": {
+        "offset": 3032,
+        "size": 0
+      },
+      "descriptors": {
+        "offset": 0,
+        "size": 2000
+      },
+      "rollback_index": 0,
+      "flags": 3,
+      "flag_names": [
+        "HASHTREE_DISABLED",
+        "VERIFICATION_DISABLED"
+      ],
+      "rollback_index_location": 0,
+      "release_string": "avbtool 1.4.0",
+      "disable_verification": false,
+      "dm_verity_mode": 0,
+      "footer_present": false,
+      "expected_min_size": 3904,
+      "file_size_ok": true,
+      "descriptor_items": [
+        {
+          "tag": 0,
+          "num_bytes_following": 56,
+          "type": "property",
+          "key": "com.android.build.boot.os_version",
+          "value": "17"
+        },
+        {
+          "tag": 0,
+          "num_bytes_following": 136,
+          "type": "property",
+          "key": "com.android.build.boot.fingerprint",
+          "value": "xiaomi/ginkgo_eea/ginkgo:11/RKQ1.201004.002/V12.5.12.0.RCOEUXM:user/release-keys"
+        },
+        {
+          "tag": 0,
+          "num_bytes_following": 72,
+          "type": "property",
+          "key": "com.android.build.boot.security_patch",
+          "value": "2022-10-01"
+        },
+        {
+          "tag": 0,
+          "num_bytes_following": 136,
+          "type": "property",
+          "key": "com.android.build.dtbo.fingerprint",
+          "value": "xiaomi/ginkgo_eea/ginkgo:11/RKQ1.201004.002/V12.5.12.0.RCOEUXM:user/release-keys"
+        },
+        {
+          "tag": 0,
+          "num_bytes_following": 56,
+          "type": "property",
+          "key": "com.android.build.system.os_version",
+          "value": "17"
+        },
+        {
+          "tag": 0,
+          "num_bytes_following": 136,
+          "type": "property",
+          "key": "com.android.build.system.fingerprint",
+          "value": "Xiaomi/lineage_ginkgo/ginkgo:17/CP2A.260605.016/73c4bc5ee1:userdebug/release-keys"
+        },
+        {
+          "tag": 0,
+          "num_bytes_following": 72,
+          "type": "property",
+          "key": "com.android.build.system.security_patch",
+          "value": "2026-12-01"
+        },
+        {
+          "tag": 0,
+          "num_bytes_following": 56,
+          "type": "property",
+          "key": "com.android.build.vendor.os_version",
+          "value": "17"
+        },
+        {
+          "tag": 0,
+          "num_bytes_following": 136,
+          "type": "property",
+          "key": "com.android.build.vendor.fingerprint",
+          "value": "xiaomi/ginkgo_eea/ginkgo:11/RKQ1.201004.002/V12.5.12.0.RCOEUXM:user/release-keys"
+        },
+        {
+          "tag": 0,
+          "num_bytes_following": 72,
+          "type": "property",
+          "key": "com.android.build.vendor.security_patch",
+          "value": "2022-10-01"
+        },
+        {
+          "tag": 2,
+          "num_bytes_following": 184,
+          "type": "hash",
+          "image_size": 21463040,
+          "hash_algorithm": "sha256",
+          "digest": "0000000400000020000000200000000000000000000000000000000000000000"
+        },
+        {
+          "tag": 2,
+          "num_bytes_following": 184,
+          "type": "hash",
+          "image_size": 344064,
+          "hash_algorithm": "sha256",
+          "digest": "0000000400000020000000200000000000000000000000000000000000000000"
+        },
+        {
+          "tag": 1,
+          "num_bytes_following": 240,
+          "type": "hashtree"
+        },
+        {
+          "tag": 1,
+          "num_bytes_following": 240,
+          "type": "hashtree"
+        }
+      ],
+      "section_summary": "SHA256_RSA4096 rollback=0 flags=0x3 (HASHTREE_DISABLED,VERIFICATION_DISABLED) rollback_loc=0 release='avbtool 1.4.0' descriptors=14",
+      "summary": "SHA256_RSA4096 rollback=0 flags=0x3 (HASHTREE_DISABLED,VERIFICATION_DISABLED) rollback_loc=0 release='avbtool 1.4.0' descriptors=14"
+    },
+    {
+      "name": "vbmetabak.img",
+      "size": 65536,
+      "sha256": "8ba9f57e02ad85c7382c0ddc51f00538361938d206ec2b891355266237c4598d",
+      "format": "avb-vbmeta",
+      "required_libavb": "1.0",
+      "authentication_data_size": 320,
+      "auxiliary_data_size": 2496,
+      "algorithm": "SHA256_RSA2048",
+      "hash": {
+        "offset": 0,
+        "size": 32
+      },
+      "signature": {
+        "offset": 32,
+        "size": 256
+      },
+      "public_key": {
+        "offset": 1976,
+        "size": 520
+      },
+      "public_key_metadata": {
+        "offset": 2496,
+        "size": 0
+      },
+      "descriptors": {
+        "offset": 0,
+        "size": 1976
+      },
+      "rollback_index": 0,
+      "flags": 0,
+      "flag_names": [],
+      "rollback_index_location": 0,
+      "release_string": "avbtool 1.1.0",
+      "disable_verification": false,
+      "dm_verity_mode": 0,
+      "footer_present": false,
+      "expected_min_size": 3072,
+      "file_size_ok": true,
+      "descriptor_items": [
+        {
+          "tag": 4,
+          "num_bytes_following": 608,
+          "type": "chain_partition",
+          "rollback_index_location": 1,
+          "partition_name": "recovery"
+        },
+        {
+          "tag": 4,
+          "num_bytes_following": 608,
+          "type": "chain_partition",
+          "rollback_index_location": 2,
+          "partition_name": "system"
+        },
+        {
+          "tag": 1,
+          "num_bytes_following": 224,
+          "type": "hashtree"
+        },
+        {
+          "tag": 0,
+          "num_bytes_following": 72,
+          "type": "property",
+          "key": "com.android.build.vendor.security_patch",
+          "value": "2018-08-05"
+        },
+        {
+          "tag": 2,
+          "num_bytes_following": 184,
+          "type": "hash",
+          "image_size": 1069569,
+          "hash_algorithm": "sha256",
+          "digest": "0000000400000020000000200000000000000000000000000000000000000000"
+        },
+        {
+          "tag": 2,
+          "num_bytes_following": 184,
+          "type": "hash",
+          "image_size": 14032896,
+          "hash_algorithm": "sha256",
+          "digest": "0000000400000020000000200000000000000000000000000000000000000000"
+        }
+      ],
+      "section_summary": "SHA256_RSA2048 rollback=0 flags=0x0 (none) rollback_loc=0 release='avbtool 1.1.0' descriptors=6",
+      "summary": "SHA256_RSA2048 rollback=0 flags=0x0 (none) rollback_loc=0 release='avbtool 1.1.0' descriptors=6"
+    }
+  ]
+}

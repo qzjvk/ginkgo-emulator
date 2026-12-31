@@ -1,0 +1,847 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 4.14.357-openela-perf-ge51dd574901c-dirty (ff@ff) (gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1), GNU ld (GNU Binutils for Ubuntu) 2.46) #3 SMP PREEMPT Tue Dec 29 16:52:37 UTC 2026
+[    0.000000] Boot CPU: AArch64 Processor [410fd034]
+[    0.000000] Machine: Ginkgo QEMU bring-up machine (v0)
+[    0.000000] debug: ignoring loglevel setting.
+[    0.000000] cma: Reserved 16 MiB at 0x00000000ff000000
+[    0.000000] On node 0 totalpages: 524288
+[    0.000000]   DMA zone: 8192 pages used for memmap
+[    0.000000]   DMA zone: 0 pages reserved
+[    0.000000]   DMA zone: 524288 pages, LIFO batch:31
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 23 pages/cpu s55064 r8192 d30952 u94208
+[    0.000000] pcpu-alloc: s55064 r8192 d30952 u94208 alloc=23*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 [0] 4 [0] 5 [0] 6 [0] 7 
+[    0.000000] CPU features: enabling workaround for ARM erratum 845719
+[    0.000000] CPU features: kernel page table isolation disabled by kernel configuration
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 516096
+[    0.000000] Kernel command line: cgroup_disable=pressure console=ttyAMA0,115200 loglevel=7 ignore_loglevel nokaslr panic=-1 androidboot.hardware=qcom androidboot.console=ttyAMA0 androidboot.selinux=permissive androidboot.boot_devices=soc/a007000.virtio_mmio
+[    0.000000] I am goodix fingerprint
+[    0.000000] I am old board for imx582 camera
+[    0.000000] cgroup: Disabling pressure control group feature
+[    0.000000] log_buf_len individual max cpu contribution: 131072 bytes
+[    0.000000] log_buf_len total cpu_extra contributions: 917504 bytes
+[    0.000000] log_buf_len min size: 131072 bytes
+[    0.000000] log_buf_len: 1048576 bytes
+[    0.000000] early log buf free: 129024(98%)
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes)
+[    0.000000] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.000000] mem auto-init: stack:off, heap alloc:on, heap free:off
+[    0.000000] Memory: 1989896K/2097152K available (22014K kernel code, 2990K rwdata, 12372K rodata, 2048K init, 3686K bss, 90872K reserved, 16384K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU dyntick-idle grace-period acceleration is enabled.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x000000000f300000
+[    0.000000] 	Offload RCU callbacks from CPUs: .
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000096] sched_clock: 56 bits at 62MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.000804] clocksource: Switched to clocksource arch_sys_counter
+[    0.003173] kfence: initialized - using 524288 bytes for 63 objects at 0x        (ptrval)-0x        (ptrval)
+[    0.006569] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=625000)
+[    0.006748] pid_max: default: 32768 minimum: 301
+[    0.015526] LSM: Security Framework initializing
+[    0.016905] SELinux:  Initializing.
+[    0.018272] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.018364] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.074502] NOHZ: local_softirq_pending 02
+[    0.078779] ASID allocator initialised with 65536 entries
+[    0.086877] Hierarchical SRCU implementation.
+[    0.094555] mem dump base table DT node does not exist
+[    0.100515] smp: Bringing up secondary CPUs ...
+[    0.121732] GICv3: CPU1: found redistributor 1 region 0:0x000000000f320000
+[    0.122131] CPU1: Booted secondary processor [410fd034]
+[    0.147597] psci: failed to boot CPU2 (-22)
+[    0.147679] CPU2: failed to boot: -22
+[    0.164959] psci: failed to boot CPU3 (-22)
+[    0.165029] CPU3: failed to boot: -22
+[    0.178144] psci: failed to boot CPU4 (-22)
+[    0.178198] CPU4: failed to boot: -22
+[    0.191209] psci: failed to boot CPU5 (-22)
+[    0.191269] CPU5: failed to boot: -22
+[    0.203333] psci: failed to boot CPU6 (-22)
+[    0.203376] CPU6: failed to boot: -22
+[    0.215818] psci: failed to boot CPU7 (-22)
+[    0.215867] CPU7: failed to boot: -22
+[    0.216466] smp: Brought up 1 node, 2 CPUs
+[    0.216531] SMP: Total of 2 processors activated.
+[    0.216684] CPU features: detected: GIC system register CPU interface
+[    0.216713] CPU features: detected: 32-bit EL0 Support
+[    0.434534] CPU: All CPU(s) started at EL1
+[    0.435447] alternatives: patching kernel code
+[    0.436827] scm_enable_mem_protection: SCM call failed
+[    0.464435] Registered cp15_barrier emulation handler
+[    0.464718] Registered setend emulation handler
+[    0.467084] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.467740] futex hash table entries: 2048 (order: 6, 262144 bytes)
+[    0.472012] pinctrl core: initialized pinctrl subsystem
+[    0.473064] regulator: Failed to create debugfs directory
+[    0.487471] NET: Registered protocol family 16
+[    0.495584] schedtune: configured to support 6 boost groups
+[    0.505329] cpuidle: using governor menu
+[    0.505905] cpuidle: using governor qcom
+[    0.507248] NET: Registered protocol family 42
+[    0.509795] vdso: 2 pages (1 code @         (ptrval), 1 data @         (ptrval))
+[    0.510050] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.523987] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.527983] Serial: AMBA PL011 UART driver
+[    0.531832] exit: IPA_USB init success!
+[    0.541737] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 6, base_baud = 0) is a PL011 rev1
+[    0.552994] console [ttyAMA0] enabled
+[    0.650268] socinfo_init: Can't find SMEM_HW_SW_BUILD_ID; falling back on dummy values.
+[    0.652482] can't find qcom,msm-imem node
+[    0.652697] socinfo_print: v0.1, id=394, ver=0.1
+[    0.652864] pil: failed to find qcom,msm-imem-pil node
+[    0.656917] SCSI subsystem initialized
+[    0.658225] usbcore: registered new interface driver usbfs
+[    0.658752] usbcore: registered new interface driver hub
+[    0.659103] usbcore: registered new device driver usb
+[    0.660289] media: Linux media interface: v0.10
+[    0.660541] Linux video capture interface: v2.00
+[    0.670525] Advanced Linux Sound Architecture Driver Initialized.
+[    0.680177] Bluetooth: Core ver 2.22
+[    0.681331] NET: Registered protocol family 31
+[    0.681462] Bluetooth: HCI device and connection manager initialized
+[    0.681862] Bluetooth: HCI socket layer initialized
+[    0.682036] Bluetooth: L2CAP socket layer initialized
+[    0.682285] Bluetooth: SCO socket layer initialized
+[    0.694756] pcie:pcie_init.
+[    0.707431] clocksource: Switched to clocksource arch_sys_counter
+[    0.914295] VFS: Disk quotas dquot_6.6.0
+[    0.914747] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.916060] msm_bus_fabric_init_driver
+[    0.919138] NET: Registered protocol family 2
+[    0.921521] IP idents hash table entries: 32768 (order: 6, 262144 bytes)
+[    0.930570] TCP established hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.931951] TCP bind hash table entries: 16384 (order: 6, 262144 bytes)
+[    0.932405] TCP: Hash tables configured (established 16384 bind 16384)
+[    0.934363] UDP hash table entries: 1024 (order: 3, 32768 bytes)
+[    0.934804] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes)
+[    0.937155] NET: Registered protocol family 1
+[    0.937885] PCI: CLS 0 bytes, default 128
+[    0.948833] Trying to unpack rootfs image as initramfs...
+[    0.988050] Freeing initrd memory: 3500K
+[    1.033227] audit: initializing netlink subsys (disabled)
+[    1.037940] audit: type=2000 audit(1.030:1): state=initialized audit_enabled=0 res=1
+[    1.038815] Initialise system trusted keyrings
+[    1.042570] workingset: timestamp_bits=45 max_order=19 bucket_order=0
+[    1.063217] Registering sdcardfs 0.1
+[    1.066211] fuse init (API version 7.26)
+[    1.116836] Key type asymmetric registered
+[    1.117378] Asymmetric key parser 'x509' registered
+[    1.117867] io scheduler noop registered
+[    1.118810] io scheduler cfq registered (default)
+[    1.118928] io scheduler mq-deadline registered
+[    1.119027] io scheduler kyber registered
+[    1.129351] msm_geni_serial_init: Driver initialized
+[    3.577990] diag: Pcie registration initiated for id: 0
+[    3.584934] diag: diag_pcie_register: failed registering pcie channels
+[    3.585206] diag: MUX: unable to register pcie operations for proc: 0, err: -22
+[    3.585541] diag: MUX: unable to register PCIe operations, continuing with USB registrations for proc: 0, err: -22
+[    3.651928] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    3.695949] brd: module loaded
+[    3.732524] loop: module loaded
+[    3.828027]  vda: vda1 vda2 vda3 vda4 vda5 vda6 vda7 vda8 vda9 vda10 vda11 vda12
+[    3.835013] zram: Added device: zram0
+[    3.838768] Ethernet Channel Bonding Driver: v3.7.1 (April 27, 2011)
+[    3.856981] wireguard: WireGuard 1.0.20220627 loaded. See www.wireguard.com for information.
+[    3.857316] wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+[    3.859896] tun: Universal TUN/TAP device driver, 1.6
+[    3.860602] PPP generic driver version 2.4.2
+[    3.862605] PPP BSD Compression module registered
+[    3.862795] PPP Deflate Compression module registered
+[    3.863246] PPP MPPE Compression module registered
+[    3.863392] NET: Registered protocol family 24
+[    3.863824] PPTP driver version 0.8.5
+[    3.869784] wcnss_pre_alloc_init: Failed to create debugfs dir
+[    3.870122] cnss_utils: Unable to create debugfs -19
+[    3.870249] CLD80211: Initializing
+[    3.871639] usbcore: registered new interface driver r8152
+[    3.871895] usbcore: registered new interface driver asix
+[    3.872245] usbcore: registered new interface driver ax88179_178a
+[    3.872479] usbcore: registered new interface driver cdc_ether
+[    3.872687] usbcore: registered new interface driver net1080
+[    3.872842] usbcore: registered new interface driver cdc_subset
+[    3.873014] usbcore: registered new interface driver zaurus
+[    3.874680] usbcore: registered new interface driver cdc_ncm
+[    3.878980] usbcore: registered new interface driver usb-storage
+[    3.879269] usbcore: registered new interface driver usb_ehset_test
+[    3.879457] usbcore: registered new interface driver lvs
+[    3.882731] diag: failed to find diag_dload imem node
+[    3.887213] usbcore: registered new interface driver xpad
+[    3.887460] [NVT-ts] nvt_driver_init 2476: start
+[    3.887614] [NVT-ts] nvt_driver_init 2493: Unknow Touch
+[    3.887762] [FTS_TS/E]fts_ts_init:Unknow Touch
+[    3.888142] Macle fpc1020_probe failed as fpsensor=2(1=fp)
+[    3.888978] gf_spi: status = 0x0
+[    3.889283] i2c /dev entries driver
+[    3.892548] msm_vidc:  err: Failed to create debugfs for msm_vidc
+[    3.895047] ------------[ cut here ]------------
+[    3.895799] WARNING: CPU: 0 PID: 1 at drivers/media/platform/msm/camera_v2/msm.c:427 msm_sd_register+0x1c0/0x280
+[    3.896133] Modules linked in:
+[    3.896549] CPU: 0 PID: 1 Comm: swapper/0 Not tainted 4.14.357-openela-perf-ge51dd574901c-dirty #3
+[    3.896712] Hardware name: Ginkgo QEMU bring-up machine (v0) (DT)
+[    3.896954] task:         (ptrval) task.stack:         (ptrval)
+[    3.897113] pc : msm_sd_register+0x1c0/0x280
+[    3.897231] lr : msm_sensor_init_module+0xd0/0x134
+[    3.897327] sp : ffffff801005bd60 pstate : 40400045
+[    3.897448] x29: ffffff801005bd60 x28: 0000000000000000 
+[    3.897595] x27: 0000000000000000 x26: 0000000000000000 
+[    3.897691] x25: ffffff80124bdc90 x24: ffffff80124ad0a0 
+[    3.897784] x23: ffffff80124ad060 x22: ffffff80129c9b10 
+[    3.897876] x21: ffffff80129c9b18 x20: ffffff80129c9630 
+[    3.897968] x19: ffffffc079d4fc20 x18: 000000000000000a 
+[    3.898058] x17: 0000000000000000 x16: 0000000068b58931 
+[    3.898151] x15: 0000000000000000 x14: ffffffffffffffff 
+[    3.898244] x13: 0000000000000000 x12: ffffffc079d7826d 
+[    3.898345] x11: ffffffffffffffff x10: ffffffc079d78a1c 
+[    3.898485] x9 : 0000000000000000 x8 : ffffffc079d4fe00 
+[    3.898582] x7 : 0000000000000000 x6 : 000000000000003f 
+[    3.898677] x5 : 0000000000000040 x4 : 0000000000000000 
+[    3.898771] x3 : 0000000000000000 x2 : 0000000000000000 
+[    3.898863] x1 : 0000000000020006 x0 : 0000000000000000 
+[    3.899068] 
+[    3.899068] PC: msm_sd_register+0x180/0x280:
+[    3.899201] 7cc0  a8c47bfd d65f03c0 f940b295 91080283 91050276 91056282 aa1603e0 aa1503e1
+[    3.899579] 7ce0  a9030fe2 97e844a7 3607f800 a9430fe2 f8160076 a9145662 f90002b6 17ffffbb
+[    3.899755] 7d00  d4210000 12800082 2a0203e0 a94153f3 a8c47bfd d65f03c0 aa1503e0 b90033e2
+[    3.899924] 7d20  97dd2163 b94033e2 f9407e60 b40001a0 b90033e2 97fd490f a9425bf5 b94033e2
+[    3.900157] 
+[    3.900157] LR: msm_sensor_init_module+0x90/0x134:
+[    3.900270] a314  321e0042 b900bc22 d2800002 52800001 97983a9f f9458a60 5281e1c1 72a00021
+[    3.900442] a334  b9004c01 91038001 f9002001 528000c1 72a00041 b9015801 91008000 979af5fc
+[    3.900661] a354  2a0003f4 34000080 f9458a60 9778cbd9 14000010 aa1503e0 979af335 d0ff36e0
+[    3.900838] a374  91298000 f90016a0 910162c2 f9458a60 9105e000 f85a0001 f900d435 b0ffde61
+[    3.901437] 
+[    3.901437] SP: 0xffffff801005bd20:
+[    3.901538] bd20  10b07d00 ffffff80 40400045 00000000 124bdc88 ffffff80 00000000 00000000
+[    3.901726] bd40  ffffffff ffffffff 1244a328 ffffff80 1005bd60 ffffff80 10b07d00 ffffff80
+[    3.901897] bd60  1005bda0 ffffff80 1244a354 ffffff80 129c9000 ffffff80 1244a284 ffffff80
+[    3.902071] bd80  15df9df8 00000000 3018d400 5bbc0e97 00000000 00000000 00000000 00000000
+[    3.902302] 
+[    3.902547] Call trace:
+[    3.902688]  msm_sd_register+0x1c0/0x280
+[    3.902775]  msm_sensor_init_module+0xd0/0x134
+[    3.902869]  do_one_initcall+0x4c/0x298
+[    3.902941]  kernel_init_freeable+0x2ac/0x344
+[    3.903024]  kernel_init+0x10/0xfc
+[    3.903087]  ret_from_fork+0x10/0x28
+[    3.903296] ---[ end trace 7a664667626b9a0d ]---
+[    3.906132] ------------[ cut here ]------------
+[    3.906318] WARNING: CPU: 0 PID: 1 at drivers/media/platform/msm/camera_v2/msm.c:427 msm_sd_register+0x1c0/0x280
+[    3.906485] Modules linked in:
+[    3.906654] CPU: 0 PID: 1 Comm: swapper/0 Tainted: G        W       4.14.357-openela-perf-ge51dd574901c-dirty #3
+[    3.906822] Hardware name: Ginkgo QEMU bring-up machine (v0) (DT)
+[    3.906938] task:         (ptrval) task.stack:         (ptrval)
+[    3.907047] pc : msm_sd_register+0x1c0/0x280
+[    3.907139] lr : msm_buf_mngr_init+0xd0/0x198
+[    3.907218] sp : ffffff801005bd50 pstate : 40400045
+[    3.907317] x29: ffffff801005bd50 x28: 0000000000000000 
+[    3.907420] x27: 0000000000000000 x26: 0000000000000000 
+[    3.907519] x25: ffffff80124bdce8 x24: ffffff80124ad0a0 
+[    3.907619] x23: ffffff80129ee9b8 x22: ffffff80129ee9b0 
+[    3.907716] x21: ffffff801220ebe8 x20: ffffff80129c9630 
+[    3.907814] x19: ffffffc079d4fc18 x18: 000000000000000a 
+[    3.907915] x17: 0000000000000000 x16: 00000000872c7a6c 
+[    3.908015] x15: 0000000000000000 x14: ffffffffffffffff 
+[    3.908114] x13: 0000000000000000 x12: ffffffc079d7826a 
+[    3.908213] x11: 0000000000000000 x10: 0000000000000000 
+[    3.908326] x9 : ffffff8010a69280 x8 : 0000000000000000 
+[    3.908426] x7 : ffffff8010a68600 x6 : ffffff8010a68660 
+[    3.908538] x5 : 0000000000000000 x4 : 0000000000000000 
+[    3.908638] x3 : 0000000000000000 x2 : 0000000000000000 
+[    3.908736] x1 : 0000000000040000 x0 : 0000000000000000 
+[    3.908851] 
+[    3.908851] PC: msm_sd_register+0x180/0x280:
+[    3.908952] 7cc0  a8c47bfd d65f03c0 f940b295 91080283 91050276 91056282 aa1603e0 aa1503e1
+[    3.909153] 7ce0  a9030fe2 97e844a7 3607f800 a9430fe2 f8160076 a9145662 f90002b6 17ffffbb
+[    3.909344] 7d00  d4210000 12800082 2a0203e0 a94153f3 a8c47bfd d65f03c0 aa1503e0 b90033e2
+[    3.909518] 7d20  97dd2163 b94033e2 f9407e60 b40001a0 b90033e2 97fd490f a9425bf5 b94033e2
+[    3.909705] 
+[    3.909705] LR: msm_buf_mngr_init+0x90/0x198:
+[    3.909808] aa64  321e0000 b900b420 91006020 f9007401 52800001 979838ca f944da80 5281e021
+[    3.909982] aa84  72a00021 91006000 b9002c01 91018261 f9005801 52a00081 b9013801 979af428
+[    3.910162] aaa4  2a0003f5 34000240 91020263 2a0003e4 aa0303e1 528072c2 d0ffdea0 91136000
+[    3.910351] aac4  97c3716f 14000023 d4210000 91020263 52806fa2 aa0303e1 d0ffdea0 12800175
+[    3.910553] 
+[    3.910553] SP: 0xffffff801005bd10:
+[    3.910702] bd10  10b07d00 ffffff80 40400045 00000000 1220ebe8 ffffff80 00000000 00000000
+[    3.910896] bd30  ffffffff ffffffff 1244aa7c ffffff80 1005bd50 ffffff80 10b07d00 ffffff80
+[    3.911074] bd50  1005bd90 ffffff80 1244aaa4 ffffff80 11a1b560 ffffff80 129ee000 ffffff80
+[    3.911266] bd70  1218bcd0 ffffff80 11519d60 ffffff80 00000000 00000000 00000000 00000000
+[    3.911455] 
+[    3.911495] Call trace:
+[    3.911556]  msm_sd_register+0x1c0/0x280
+[    3.911636]  msm_buf_mngr_init+0xd0/0x198
+[    3.911716]  do_one_initcall+0x4c/0x298
+[    3.911792]  kernel_init_freeable+0x2ac/0x344
+[    3.911877]  kernel_init+0x10/0xfc
+[    3.911943]  ret_from_fork+0x10/0x28
+[    3.912069] ---[ end trace 7a664667626b9a0e ]---
+[    3.912590] CAM-BUFMGR msm_buf_mngr_init:918 msm_buf_mngr_init: msm_sd_register error = -5
+[    3.915392] device-mapper: uevent: version 1.0.3
+[    3.916746] device-mapper: ioctl: 4.37.0-ioctl (2017-09-20) initialised: dm-devel@redhat.com
+[    3.922682] sdhci: Secure Digital Host Controller Interface driver
+[    3.922921] sdhci: Copyright(c) Pierre Ossman
+[    3.923015] sdhci-pltfm: SDHCI platform and OF driver helper
+[    3.924183] hidraw: raw HID events driver (C) Jiri Kosina
+[    3.926268] usbcore: registered new interface driver usbhid
+[    3.926408] usbhid: USB HID core driver
+[    3.927132] ashmem: initialized
+[    3.927591] wlan_hdd_state wlan major(236) initialized
+[    3.931287] usbcore: registered new interface driver snd-usb-audio
+[    3.938574] rmnet_perf_init(): initializing rmnet_perf
+[    3.939225] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = lo
+[    3.939475] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = bond0
+[    3.939609] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = dummy0
+[    3.939775] rmnet_shs_module_init(): Starting rmnet SHS module
+[    3.954840] servloc: init_service_locator: Service Locator not enabled
+[    3.955095] servloc: pd_locator_work: Unable to connect to service locator!, rc = -19
+[    3.963796] GACT probability NOT on
+[    3.964359] Mirror/redirect action on
+[    3.964965] u32 classifier
+[    3.965055]     Actions configured
+[    3.965581] Netfilter messages via NETLINK v0.30.
+[    3.967450] nf_conntrack version 0.5.0 (16384 buckets, 65536 max)
+[    3.969631] ctnetlink v0.93: registering with nfnetlink.
+[    3.975253] xt_time: kernel timezone is -0000
+[    3.975786] gre: GRE over IPv4 demultiplexor driver
+[    3.975923] IPv4 over IPsec tunneling driver
+[    3.977366] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = ip_vti0
+[    3.982578] ip_tables: (C) 2000-2006 Netfilter Core Team
+[    3.992511] arp_tables: arp_tables: (C) 2002 David S. Miller
+[    3.996117] Initializing XFRM netlink socket
+[    3.996706] IPsec XFRM device driver
+[    3.998641] NET: Registered protocol family 10
+[    4.015571] Segment Routing with IPv6
+[    4.017204] mip6: Mobile IPv6
+[    4.017557] ip6_tables: (C) 2000-2006 Netfilter Core Team
+[    4.028009] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = ip6_vti0
+[    4.030288] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    4.032018] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = sit0
+[    4.036103] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = ip6tnl0
+[    4.037301] NET: Registered protocol family 17
+[    4.037930] NET: Registered protocol family 15
+[    4.038715] Ebtables v2.0 registered
+[    4.040004] l2tp_core: L2TP core driver, V2.0
+[    4.040380] l2tp_ppp: PPPoL2TP kernel driver, V2.0
+[    4.040501] l2tp_ip: L2TP IP encapsulation support (L2TPv3)
+[    4.041386] l2tp_netlink: L2TP netlink interface
+[    4.041781] l2tp_eth: L2TP ethernet pseudowire support (L2TPv3)
+[    4.041913] l2tp_ip6: L2TP IP encapsulation support for IPv6 (L2TPv3)
+[    4.043178] sctp: Hash tables configured (bind 256/256)
+[    4.048520] core_ctl: Creating CPU group 0
+[    4.048758] core_ctl: HW configuration not supported
+[    4.048872] core_ctl: unable to create core ctl group: -22
+[    4.050276] registered taskstats version 1
+[    4.050552] Loading compiled-in X.509 certificates
+[    4.051886] Key type ._fscrypt registered
+[    4.052007] Key type .fscrypt registered
+[    4.052095] Key type fscrypt-provisioning registered
+[    4.060298] Error: swapper/0: fastrpc_device_init: failed to create debugfs root dir
+[    4.065818] hctosys: unable to open rtc device (rtc0)
+[    4.066990] ipa-wan ipa3_wwan_init:4917 ipa3_ctx was not initialized
+[    4.067254] ipa_get_ipc_logbuf:3418 IPA HW is not supported
+[    4.067424] ipa_get_ipc_logbuf_low:3431 IPA HW is not supported
+[    4.068222] RNDIS_IPA module is loaded.
+[    4.069437] ALSA device list:
+[    4.069628]   No soundcards found.
+[    4.076963] uart-pl011 9000000.pl011: no DMA platform data
+[    4.139130] Freeing unused kernel memory: 2048K
+[    4.563079] init: init first stage started!
+[    4.571919] init: Unable to open /lib/modules, skipping module loading.
+[    4.586586] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[    4.865131] init: AVB is not enabled, skip verity setup for '/metadata'
+[    4.884556] init: [libfs_mgr] superblock s_max_mnt_count:65535,/dev/block/by-name/metadata
+[    5.022380] EXT4-fs (vda2): mounted filesystem with ordered data mode. Opts: errors=remount-ro
+[    5.024807] init: [libfs_mgr] check_fs(): mount(/dev/block/by-name/metadata,/metadata,ext4)=0: Success
+[    5.190526] init: [libfs_mgr] umount_retry(): unmount(/metadata) succeeded
+[    5.195332] init: [libfs_mgr] Not running /system/bin/e2fsck on /dev/block/vda2 (executable not in system image)
+[    5.208116] init: [libfs_mgr] fsck on /metadata took 319ms
+[    5.301601] EXT4-fs (vda2): mounting with "discard" option, but the device does not support discard
+[    5.301968] EXT4-fs (vda2): mounted filesystem with ordered data mode. Opts: discard
+[    5.303372] init: [libfs_mgr] __mount(source=/dev/block/by-name/metadata,target=/metadata,type=ext4)=0: Success
+[    5.409305] EXT4-fs (vda3): mounting with "discard" option, but the device does not support discard
+[    5.409628] EXT4-fs (vda3): mounted filesystem with ordered data mode. Opts: barrier=1,discard
+[    5.574200] reboot: Restarting system with command 'bootloader'
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 4.14.357-openela-perf-ge51dd574901c-dirty (ff@ff) (gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1), GNU ld (GNU Binutils for Ubuntu) 2.46) #3 SMP PREEMPT Tue Dec 29 16:52:37 UTC 2026
+[    0.000000] Boot CPU: AArch64 Processor [410fd034]
+[    0.000000] Machine: Ginkgo QEMU bring-up machine (v0)
+[    0.000000] debug: ignoring loglevel setting.
+[    0.000000] cma: Reserved 16 MiB at 0x00000000ff000000
+[    0.000000] On node 0 totalpages: 524288
+[    0.000000]   DMA zone: 8192 pages used for memmap
+[    0.000000]   DMA zone: 0 pages reserved
+[    0.000000]   DMA zone: 524288 pages, LIFO batch:31
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 23 pages/cpu s55064 r8192 d30952 u94208
+[    0.000000] pcpu-alloc: s55064 r8192 d30952 u94208 alloc=23*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 [0] 4 [0] 5 [0] 6 [0] 7 
+[    0.000000] CPU features: enabling workaround for ARM erratum 845719
+[    0.000000] CPU features: kernel page table isolation disabled by kernel configuration
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 516096
+[    0.000000] Kernel command line: cgroup_disable=pressure console=ttyAMA0,115200 loglevel=7 ignore_loglevel nokaslr panic=-1 androidboot.hardware=qcom androidboot.console=ttyAMA0 androidboot.selinux=permissive androidboot.boot_devices=soc/a007000.virtio_mmio
+[    0.000000] I am goodix fingerprint
+[    0.000000] I am old board for imx582 camera
+[    0.000000] cgroup: Disabling pressure control group feature
+[    0.000000] log_buf_len individual max cpu contribution: 131072 bytes
+[    0.000000] log_buf_len total cpu_extra contributions: 917504 bytes
+[    0.000000] log_buf_len min size: 131072 bytes
+[    0.000000] log_buf_len: 1048576 bytes
+[    0.000000] early log buf free: 129024(98%)
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes)
+[    0.000000] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.000000] mem auto-init: stack:off, heap alloc:on, heap free:off
+[    0.000000] Memory: 1989896K/2097152K available (22014K kernel code, 2990K rwdata, 12372K rodata, 2048K init, 3686K bss, 90872K reserved, 16384K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU dyntick-idle grace-period acceleration is enabled.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x000000000f300000
+[    0.000000] 	Offload RCU callbacks from CPUs: .
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000122] sched_clock: 56 bits at 62MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.000977] clocksource: Switched to clocksource arch_sys_counter
+[    0.003789] kfence: initialized - using 524288 bytes for 63 objects at 0x        (ptrval)-0x        (ptrval)
+[    0.007246] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=625000)
+[    0.007458] pid_max: default: 32768 minimum: 301
+[    0.016413] LSM: Security Framework initializing
+[    0.017900] SELinux:  Initializing.
+[    0.019332] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.019439] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.086483] ASID allocator initialised with 65536 entries
+[    0.095182] Hierarchical SRCU implementation.
+[    0.104948] mem dump base table DT node does not exist
+[    0.111151] smp: Bringing up secondary CPUs ...
+[    0.134023] GICv3: CPU1: found redistributor 1 region 0:0x000000000f320000
+[    0.134606] CPU1: Booted secondary processor [410fd034]
+[    0.158411] psci: failed to boot CPU2 (-22)
+[    0.158541] CPU2: failed to boot: -22
+[    0.176570] psci: failed to boot CPU3 (-22)
+[    0.176630] CPU3: failed to boot: -22
+[    0.189696] psci: failed to boot CPU4 (-22)
+[    0.189758] CPU4: failed to boot: -22
+[    0.203767] psci: failed to boot CPU5 (-22)
+[    0.203821] CPU5: failed to boot: -22
+[    0.216933] psci: failed to boot CPU6 (-22)
+[    0.216995] CPU6: failed to boot: -22
+[    0.230204] psci: failed to boot CPU7 (-22)
+[    0.230260] CPU7: failed to boot: -22
+[    0.231120] smp: Brought up 1 node, 2 CPUs
+[    0.231202] SMP: Total of 2 processors activated.
+[    0.231322] CPU features: detected: GIC system register CPU interface
+[    0.231348] CPU features: detected: 32-bit EL0 Support
+[    0.732626] CPU: All CPU(s) started at EL1
+[    0.733201] alternatives: patching kernel code
+[    0.735389] scm_enable_mem_protection: SCM call failed
+[    0.751185] Registered cp15_barrier emulation handler
+[    0.751371] Registered setend emulation handler
+[    0.752876] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.753153] futex hash table entries: 2048 (order: 6, 262144 bytes)
+[    0.755063] pinctrl core: initialized pinctrl subsystem
+[    0.755636] regulator: Failed to create debugfs directory
+[    0.763877] NET: Registered protocol family 16
+[    0.768851] schedtune: configured to support 6 boost groups
+[    0.774512] cpuidle: using governor menu
+[    0.774798] cpuidle: using governor qcom
+[    0.775497] NET: Registered protocol family 42
+[    0.777406] vdso: 2 pages (1 code @         (ptrval), 1 data @         (ptrval))
+[    0.777686] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.789250] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.795260] Serial: AMBA PL011 UART driver
+[    0.798512] exit: IPA_USB init success!
+[    0.809646] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 6, base_baud = 0) is a PL011 rev1
+[    0.822608] console [ttyAMA0] enabled
+[    0.896436] socinfo_init: Can't find SMEM_HW_SW_BUILD_ID; falling back on dummy values.
+[    0.897639] can't find qcom,msm-imem node
+[    0.897816] socinfo_print: v0.1, id=394, ver=0.1
+[    0.897981] pil: failed to find qcom,msm-imem-pil node
+[    0.902937] SCSI subsystem initialized
+[    0.904036] usbcore: registered new interface driver usbfs
+[    0.904516] usbcore: registered new interface driver hub
+[    0.904836] usbcore: registered new device driver usb
+[    0.905888] media: Linux media interface: v0.10
+[    0.906099] Linux video capture interface: v2.00
+[    0.913299] Advanced Linux Sound Architecture Driver Initialized.
+[    0.924301] Bluetooth: Core ver 2.22
+[    0.925039] NET: Registered protocol family 31
+[    0.925194] Bluetooth: HCI device and connection manager initialized
+[    0.925592] Bluetooth: HCI socket layer initialized
+[    0.925784] Bluetooth: L2CAP socket layer initialized
+[    0.926042] Bluetooth: SCO socket layer initialized
+[    0.935644] pcie:pcie_init.
+[    0.945140] clocksource: Switched to clocksource arch_sys_counter
+[    1.161566] VFS: Disk quotas dquot_6.6.0
+[    1.162196] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    1.163952] msm_bus_fabric_init_driver
+[    1.168858] NET: Registered protocol family 2
+[    1.171760] IP idents hash table entries: 32768 (order: 6, 262144 bytes)
+[    1.182601] TCP established hash table entries: 16384 (order: 5, 131072 bytes)
+[    1.183456] TCP bind hash table entries: 16384 (order: 6, 262144 bytes)
+[    1.183899] TCP: Hash tables configured (established 16384 bind 16384)
+[    1.185639] UDP hash table entries: 1024 (order: 3, 32768 bytes)
+[    1.186025] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes)
+[    1.187872] NET: Registered protocol family 1
+[    1.188592] PCI: CLS 0 bytes, default 128
+[    1.200539] Trying to unpack rootfs image as initramfs...
+[    1.285173] Freeing initrd memory: 3500K
+[    1.322863] audit: initializing netlink subsys (disabled)
+[    1.327325] Initialise system trusted keyrings
+[    1.329872] audit: type=2000 audit(1.320:1): state=initialized audit_enabled=0 res=1
+[    1.330599] workingset: timestamp_bits=45 max_order=19 bucket_order=0
+[    1.348586] Registering sdcardfs 0.1
+[    1.352881] fuse init (API version 7.26)
+[    1.635029] Key type asymmetric registered
+[    1.635736] Asymmetric key parser 'x509' registered
+[    1.636293] io scheduler noop registered
+[    1.637325] io scheduler cfq registered (default)
+[    1.637525] io scheduler mq-deadline registered
+[    1.637639] io scheduler kyber registered
+[    1.655367] msm_geni_serial_init: Driver initialized
+[    1.668951] diag: Pcie registration initiated for id: 0
+[    1.679411] diag: diag_pcie_register: failed registering pcie channels
+[    1.679693] diag: MUX: unable to register pcie operations for proc: 0, err: -22
+[    1.679912] diag: MUX: unable to register PCIe operations, continuing with USB registrations for proc: 0, err: -22
+[    1.782202] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    1.823343] brd: module loaded
+[    1.847704] loop: module loaded
+[    1.920201]  vda: vda1 vda2 vda3 vda4 vda5 vda6 vda7 vda8 vda9 vda10 vda11 vda12
+[    1.927915] zram: Added device: zram0
+[    1.932970] Ethernet Channel Bonding Driver: v3.7.1 (April 27, 2011)
+[    1.949908] wireguard: WireGuard 1.0.20220627 loaded. See www.wireguard.com for information.
+[    1.950191] wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+[    1.953524] tun: Universal TUN/TAP device driver, 1.6
+[    1.954375] PPP generic driver version 2.4.2
+[    1.955280] PPP BSD Compression module registered
+[    1.955541] PPP Deflate Compression module registered
+[    1.956024] PPP MPPE Compression module registered
+[    1.956220] NET: Registered protocol family 24
+[    1.956755] PPTP driver version 0.8.5
+[    1.960331] wcnss_pre_alloc_init: Failed to create debugfs dir
+[    1.960777] cnss_utils: Unable to create debugfs -19
+[    1.961759] CLD80211: Initializing
+[    1.962651] usbcore: registered new interface driver r8152
+[    1.963024] usbcore: registered new interface driver asix
+[    1.963459] usbcore: registered new interface driver ax88179_178a
+[    1.963750] usbcore: registered new interface driver cdc_ether
+[    1.963974] usbcore: registered new interface driver net1080
+[    1.964178] usbcore: registered new interface driver cdc_subset
+[    1.964382] usbcore: registered new interface driver zaurus
+[    1.965749] usbcore: registered new interface driver cdc_ncm
+[    1.969370] usbcore: registered new interface driver usb-storage
+[    1.969698] usbcore: registered new interface driver usb_ehset_test
+[    1.969927] usbcore: registered new interface driver lvs
+[    1.973410] diag: failed to find diag_dload imem node
+[    1.979650] usbcore: registered new interface driver xpad
+[    1.979929] [NVT-ts] nvt_driver_init 2476: start
+[    1.980138] [NVT-ts] nvt_driver_init 2493: Unknow Touch
+[    1.980333] [FTS_TS/E]fts_ts_init:Unknow Touch
+[    1.981210] Macle fpc1020_probe failed as fpsensor=2(1=fp)
+[    1.982318] gf_spi: status = 0x0
+[    1.982706] i2c /dev entries driver
+[    1.986483] msm_vidc:  err: Failed to create debugfs for msm_vidc
+[    1.989315] ------------[ cut here ]------------
+[    1.990114] WARNING: CPU: 0 PID: 1 at drivers/media/platform/msm/camera_v2/msm.c:427 msm_sd_register+0x1c0/0x280
+[    1.990493] Modules linked in:
+[    1.991013] CPU: 0 PID: 1 Comm: swapper/0 Not tainted 4.14.357-openela-perf-ge51dd574901c-dirty #3
+[    1.991199] Hardware name: Ginkgo QEMU bring-up machine (v0) (DT)
+[    1.991462] task:         (ptrval) task.stack:         (ptrval)
+[    1.991640] pc : msm_sd_register+0x1c0/0x280
+[    1.991762] lr : msm_sensor_init_module+0xd0/0x134
+[    1.991855] sp : ffffff801005bd60 pstate : 40400045
+[    1.991977] x29: ffffff801005bd60 x28: 0000000000000000 
+[    1.992134] x27: 0000000000000000 x26: 0000000000000000 
+[    1.992234] x25: ffffff80124bdc90 x24: ffffff80124ad0a0 
+[    1.992330] x23: ffffff80124ad060 x22: ffffff80129c9b10 
+[    1.992427] x21: ffffff80129c9b18 x20: ffffff80129c9630 
+[    1.992537] x19: ffffffc079d99c20 x18: 000000000000000a 
+[    1.992637] x17: 0000000000000000 x16: 000000009b641ccb 
+[    1.992735] x15: 0000000000000000 x14: ffffffffffffffff 
+[    1.992832] x13: 0000000000000000 x12: ffffffc079daf26d 
+[    1.992940] x11: ffffffffffffffff x10: ffffffc079dafa1c 
+[    1.993080] x9 : 0000000000000000 x8 : ffffffc079d99e00 
+[    1.993182] x7 : 0000000000000000 x6 : 000000000000003f 
+[    1.993277] x5 : 0000000000000040 x4 : 0000000000000000 
+[    1.993372] x3 : 0000000000000000 x2 : 0000000000000000 
+[    1.993466] x1 : 0000000000020006 x0 : 0000000000000000 
+[    1.993683] 
+[    1.993683] PC: msm_sd_register+0x180/0x280:
+[    1.993821] 7cc0  a8c47bfd d65f03c0 f940b295 91080283 91050276 91056282 aa1603e0 aa1503e1
+[    1.994235] 7ce0  a9030fe2 97e844a7 3607f800 a9430fe2 f8160076 a9145662 f90002b6 17ffffbb
+[    1.994417] 7d00  d4210000 12800082 2a0203e0 a94153f3 a8c47bfd d65f03c0 aa1503e0 b90033e2
+[    1.994606] 7d20  97dd2163 b94033e2 f9407e60 b40001a0 b90033e2 97fd490f a9425bf5 b94033e2
+[    1.994853] 
+[    1.994853] LR: msm_sensor_init_module+0x90/0x134:
+[    1.994960] a314  321e0042 b900bc22 d2800002 52800001 97983a9f f9458a60 5281e1c1 72a00021
+[    1.995139] a334  b9004c01 91038001 f9002001 528000c1 72a00041 b9015801 91008000 979af5fc
+[    1.995315] a354  2a0003f4 34000080 f9458a60 9778cbd9 14000010 aa1503e0 979af335 d0ff36e0
+[    1.995491] a374  91298000 f90016a0 910162c2 f9458a60 9105e000 f85a0001 f900d435 b0ffde61
+[    1.996062] 
+[    1.996062] SP: 0xffffff801005bd20:
+[    1.996171] bd20  10b07d00 ffffff80 40400045 00000000 124bdc88 ffffff80 00000000 00000000
+[    1.996362] bd40  ffffffff ffffffff 1244a328 ffffff80 1005bd60 ffffff80 10b07d00 ffffff80
+[    1.996560] bd60  1005bda0 ffffff80 1244a354 ffffff80 129c9000 ffffff80 1244a284 ffffff80
+[    1.996740] bd80  2ea58de1 00000000 f6e89900 0bb92dcb 00000000 00000000 00000000 00000000
+[    1.996968] 
+[    1.997204] Call trace:
+[    1.997351]  msm_sd_register+0x1c0/0x280
+[    1.997445]  msm_sensor_init_module+0xd0/0x134
+[    1.997562]  do_one_initcall+0x4c/0x298
+[    1.997639]  kernel_init_freeable+0x2ac/0x344
+[    1.997726]  kernel_init+0x10/0xfc
+[    1.997793]  ret_from_fork+0x10/0x28
+[    1.997997] ---[ end trace 3e6306bc57a9eea0 ]---
+[    2.000533] ------------[ cut here ]------------
+[    2.000711] WARNING: CPU: 0 PID: 1 at drivers/media/platform/msm/camera_v2/msm.c:427 msm_sd_register+0x1c0/0x280
+[    2.000871] Modules linked in:
+[    2.001029] CPU: 0 PID: 1 Comm: swapper/0 Tainted: G        W       4.14.357-openela-perf-ge51dd574901c-dirty #3
+[    2.001184] Hardware name: Ginkgo QEMU bring-up machine (v0) (DT)
+[    2.001296] task:         (ptrval) task.stack:         (ptrval)
+[    2.001404] pc : msm_sd_register+0x1c0/0x280
+[    2.001489] lr : msm_buf_mngr_init+0xd0/0x198
+[    2.001584] sp : ffffff801005bd50 pstate : 40400045
+[    2.001668] x29: ffffff801005bd50 x28: 0000000000000000 
+[    2.001776] x27: 0000000000000000 x26: 0000000000000000 
+[    2.001872] x25: ffffff80124bdce8 x24: ffffff80124ad0a0 
+[    2.001969] x23: ffffff80129ee9b8 x22: ffffff80129ee9b0 
+[    2.002065] x21: ffffff801220ebe8 x20: ffffff80129c9630 
+[    2.002161] x19: ffffffc079d99c18 x18: 0000000000000000 
+[    2.002257] x17: 0000000000000000 x16: 000000004a30badd 
+[    2.002351] x15: 00000000aebfddd9 x14: 000000005aee0a9f 
+[    2.002448] x13: 00000000141c741b x12: 0000000094d97fbf 
+[    2.002566] x11: 0000000000000000 x10: 0000000000000000 
+[    2.002666] x9 : ffffff8010a69280 x8 : 0000000000000000 
+[    2.002762] x7 : ffffff8010a68600 x6 : ffffff8010a68660 
+[    2.002858] x5 : 0000000000000000 x4 : 0000000000000000 
+[    2.002954] x3 : 0000000000000000 x2 : 0000000000000000 
+[    2.003055] x1 : 0000000000040000 x0 : 0000000000000000 
+[    2.003172] 
+[    2.003172] PC: msm_sd_register+0x180/0x280:
+[    2.003267] 7cc0  a8c47bfd d65f03c0 f940b295 91080283 91050276 91056282 aa1603e0 aa1503e1
+[    2.003464] 7ce0  a9030fe2 97e844a7 3607f800 a9430fe2 f8160076 a9145662 f90002b6 17ffffbb
+[    2.003653] 7d00  d4210000 12800082 2a0203e0 a94153f3 a8c47bfd d65f03c0 aa1503e0 b90033e2
+[    2.003830] 7d20  97dd2163 b94033e2 f9407e60 b40001a0 b90033e2 97fd490f a9425bf5 b94033e2
+[    2.004020] 
+[    2.004020] LR: msm_buf_mngr_init+0x90/0x198:
+[    2.004147] aa64  321e0000 b900b420 91006020 f9007401 52800001 979838ca f944da80 5281e021
+[    2.004324] aa84  72a00021 91006000 b9002c01 91018261 f9005801 52a00081 b9013801 979af428
+[    2.004501] aaa4  2a0003f5 34000240 91020263 2a0003e4 aa0303e1 528072c2 d0ffdea0 91136000
+[    2.004688] aac4  97c3716f 14000023 d4210000 91020263 52806fa2 aa0303e1 d0ffdea0 12800175
+[    2.004880] 
+[    2.004880] SP: 0xffffff801005bd10:
+[    2.004964] bd10  10b07d00 ffffff80 40400045 00000000 124bdce0 ffffff80 00000000 00000000
+[    2.005147] bd30  ffffffff ffffffff 1244aa7c ffffff80 1005bd50 ffffff80 10b07d00 ffffff80
+[    2.005326] bd50  1005bd90 ffffff80 1244aaa4 ffffff80 11a1b560 ffffff80 129ee000 ffffff80
+[    2.005500] bd70  00000000 00000000 1005bd80 ffffff80 00000000 00000000 00000000 00000000
+[    2.005690] 
+[    2.005729] Call trace:
+[    2.005790]  msm_sd_register+0x1c0/0x280
+[    2.005862]  msm_buf_mngr_init+0xd0/0x198
+[    2.005938]  do_one_initcall+0x4c/0x298
+[    2.006013]  kernel_init_freeable+0x2ac/0x344
+[    2.006095]  kernel_init+0x10/0xfc
+[    2.006159]  ret_from_fork+0x10/0x28
+[    2.006298] ---[ end trace 3e6306bc57a9eea1 ]---
+[    2.006954] CAM-BUFMGR msm_buf_mngr_init:918 msm_buf_mngr_init: msm_sd_register error = -5
+[    2.009677] device-mapper: uevent: version 1.0.3
+[    2.011378] device-mapper: ioctl: 4.37.0-ioctl (2017-09-20) initialised: dm-devel@redhat.com
+[    2.017448] sdhci: Secure Digital Host Controller Interface driver
+[    2.017668] sdhci: Copyright(c) Pierre Ossman
+[    2.017778] sdhci-pltfm: SDHCI platform and OF driver helper
+[    2.018972] hidraw: raw HID events driver (C) Jiri Kosina
+[    2.021822] usbcore: registered new interface driver usbhid
+[    2.021999] usbhid: USB HID core driver
+[    2.022766] ashmem: initialized
+[    2.023338] wlan_hdd_state wlan major(236) initialized
+[    2.026993] usbcore: registered new interface driver snd-usb-audio
+[    2.034734] rmnet_perf_init(): initializing rmnet_perf
+[    2.035120] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = lo
+[    2.035356] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = bond0
+[    2.035495] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = dummy0
+[    2.035679] rmnet_shs_module_init(): Starting rmnet SHS module
+[    2.050289] servloc: init_service_locator: Service Locator not enabled
+[    2.050581] servloc: pd_locator_work: Unable to connect to service locator!, rc = -19
+[    2.059145] GACT probability NOT on
+[    2.059767] Mirror/redirect action on
+[    2.060406] u32 classifier
+[    2.060541]     Actions configured
+[    2.061979] Netfilter messages via NETLINK v0.30.
+[    2.064229] nf_conntrack version 0.5.0 (16384 buckets, 65536 max)
+[    2.066965] ctnetlink v0.93: registering with nfnetlink.
+[    2.073977] xt_time: kernel timezone is -0000
+[    2.074750] gre: GRE over IPv4 demultiplexor driver
+[    2.074930] IPv4 over IPsec tunneling driver
+[    2.076810] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = ip_vti0
+[    2.084006] ip_tables: (C) 2000-2006 Netfilter Core Team
+[    2.096427] arp_tables: arp_tables: (C) 2002 David S. Miller
+[    2.100612] Initializing XFRM netlink socket
+[    2.101885] IPsec XFRM device driver
+[    2.104676] NET: Registered protocol family 10
+[    2.124119] Segment Routing with IPv6
+[    2.125787] mip6: Mobile IPv6
+[    2.126201] ip6_tables: (C) 2000-2006 Netfilter Core Team
+[    2.138791] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = ip6_vti0
+[    2.142001] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    2.143514] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = sit0
+[    2.146205] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = ip6tnl0
+[    2.147668] NET: Registered protocol family 17
+[    2.148329] NET: Registered protocol family 15
+[    2.149196] Ebtables v2.0 registered
+[    2.150545] l2tp_core: L2TP core driver, V2.0
+[    2.151433] l2tp_ppp: PPPoL2TP kernel driver, V2.0
+[    2.151681] l2tp_ip: L2TP IP encapsulation support (L2TPv3)
+[    2.152035] l2tp_netlink: L2TP netlink interface
+[    2.152404] l2tp_eth: L2TP ethernet pseudowire support (L2TPv3)
+[    2.153613] l2tp_ip6: L2TP IP encapsulation support for IPv6 (L2TPv3)
+[    2.154925] sctp: Hash tables configured (bind 256/256)
+[    2.159645] core_ctl: Creating CPU group 0
+[    2.159850] core_ctl: HW configuration not supported
+[    2.159971] core_ctl: unable to create core ctl group: -22
+[    2.162848] registered taskstats version 1
+[    2.163149] Loading compiled-in X.509 certificates
+[    2.163885] Key type ._fscrypt registered
+[    2.164014] Key type .fscrypt registered
+[    2.164119] Key type fscrypt-provisioning registered
+[    2.177967] Error: swapper/0: fastrpc_device_init: failed to create debugfs root dir
+[    2.182723] hctosys: unable to open rtc device (rtc0)
+[    2.183982] ipa-wan ipa3_wwan_init:4917 ipa3_ctx was not initialized
+[    2.184261] ipa_get_ipc_logbuf:3418 IPA HW is not supported
+[    2.184488] ipa_get_ipc_logbuf_low:3431 IPA HW is not supported
+[    2.185215] RNDIS_IPA module is loaded.
+[    2.186413] ALSA device list:
+[    2.186636]   No soundcards found.
+[    2.193756] uart-pl011 9000000.pl011: no DMA platform data
+[    2.294940] Freeing unused kernel memory: 2048K
+[    2.834617] init: init first stage started!
+[    2.841998] init: Unable to open /lib/modules, skipping module loading.
+[    2.850004] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[    3.137450] init: AVB is not enabled, skip verity setup for '/metadata'
+[    3.150312] init: [libfs_mgr] superblock s_max_mnt_count:65535,/dev/block/by-name/metadata
+[    3.153592] init: [libfs_mgr] Filesystem on /dev/block/by-name/metadata was not cleanly shutdown; state flags: 0x1, incompat feature flags: 0x22c6
+[    3.262195] EXT4-fs (vda2): recovery complete
+[    3.263244] EXT4-fs (vda2): mounted filesystem with ordered data mode. Opts: errors=remount-ro
+[    3.265240] init: [libfs_mgr] check_fs(): mount(/dev/block/by-name/metadata,/metadata,ext4)=0: Success
+[    3.367608] init: [libfs_mgr] umount_retry(): unmount(/metadata) succeeded
+[    3.370297] init: [libfs_mgr] Not running /system/bin/e2fsck on /dev/block/vda2 (executable not in system image)
+[    3.382243] init: [libfs_mgr] fsck on /metadata took 224ms
+[    3.472940] EXT4-fs (vda2): mounting with "discard" option, but the device does not support discard
+[    3.473318] EXT4-fs (vda2): mounted filesystem with ordered data mode. Opts: discard
+[    3.594665] EXT4-fs (vda3): mounting with "discard" option, but the device does not support discard
+[    3.595045] EXT4-fs (vda3): mounted filesystem with ordered data mode. Opts: barrier=1,discard
+[    3.752067] reboot: Restarting system with command 'bootloader'
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 4.14.357-openela-perf-ge51dd574901c-dirty (ff@ff) (gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1), GNU ld (GNU Binutils for Ubuntu) 2.46) #3 SMP PREEMPT Tue Dec 29 16:52:37 UTC 2026
+[    0.000000] Boot CPU: AArch64 Processor [410fd034]
+[    0.000000] Machine: Ginkgo QEMU bring-up machine (v0)
+[    0.000000] debug: ignoring loglevel setting.
+[    0.000000] cma: Reserved 16 MiB at 0x00000000ff000000
+[    0.000000] On node 0 totalpages: 524288
+[    0.000000]   DMA zone: 8192 pages used for memmap
+[    0.000000]   DMA zone: 0 pages reserved
+[    0.000000]   DMA zone: 524288 pages, LIFO batch:31
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 23 pages/cpu s55064 r8192 d30952 u94208
+[    0.000000] pcpu-alloc: s55064 r8192 d30952 u94208 alloc=23*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 [0] 4 [0] 5 [0] 6 [0] 7 
+[    0.000000] CPU features: enabling workaround for ARM erratum 845719
+[    0.000000] CPU features: kernel page table isolation disabled by kernel configuration
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 516096
+[    0.000000] Kernel command line: cgroup_disable=pressure console=ttyAMA0,115200 loglevel=7 ignore_loglevel nokaslr panic=-1 androidboot.hardware=qcom androidboot.console=ttyAMA0 androidboot.selinux=permissive androidboot.boot_devices=soc/a007000.virtio_mmio
+[    0.000000] I am goodix fingerprint
+[    0.000000] I am old board for imx582 camera
+[    0.000000] cgroup: Disabling pressure control group feature
+[    0.000000] log_buf_len individual max cpu contribution: 131072 bytes
+[    0.000000] log_buf_len total cpu_extra contributions: 917504 bytes
+[    0.000000] log_buf_len min size: 131072 bytes
+[    0.000000] log_buf_len: 1048576 bytes
+[    0.000000] early log buf free: 129024(98%)
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes)
+[    0.000000] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.000000] mem auto-init: stack:off, heap alloc:on, heap free:off
+[    0.000000] Memory: 1989896K/2097152K available (22014K kernel code, 2990K rwdata, 12372K rodata, 2048K init, 3686K bss, 90872K reserved, 16384K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU dyntick-idle grace-period acceleration is enabled.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x000000000f300000
+[    0.000000] 	Offload RCU callbacks from CPUs: .
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000116] sched_clock: 56 bits at 62MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.000909] clocksource: Switched to clocksource arch_sys_counter
+[    0.003444] kfence: initialized - using 524288 bytes for 63 objects at 0x        (ptrval)-0x        (ptrval)
+[    0.007382] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=625000)
+[    0.007623] pid_max: default: 32768 minimum: 301
+[    0.017013] LSM: Security Framework initializing
+[    0.018550] SELinux:  Initializing.
+[    0.020259] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.020384] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.088973] ASID allocator initialised with 65536 entries
+[    0.097521] Hierarchical SRCU implementation.
+[    0.106282] mem dump base table DT node does not exist
+[    0.113404] smp: Bringing up secondary CPUs ...
+[    0.134744] GICv3: CPU1: found redistributor 1 region 0:0x000000000f320000
+[    0.135082] CPU1: Booted secondary processor [410fd034]
+[    0.157933] psci: failed to boot CPU2 (-22)
+[    0.158023] CPU2: failed to boot: -22
+[    0.174791] psci: failed to boot CPU3 (-22)
+[    0.174837] CPU3: failed to boot: -22
+[    0.187332] psci: failed to boot CPU4 (-22)
+[    0.187374] CPU4: failed to boot: -22
+[    0.199328] psci: failed to boot CPU5 (-22)
+[    0.199374] CPU5: failed to boot: -22
+[    0.211212] psci: failed to boot CPU6 (-22)
+[    0.211265] CPU6: failed to boot: -22
+[    0.222898] psci: failed to boot CPU7 (-22)
+[    0.222945] CPU7: failed to boot: -22
+[    0.223430] smp: Brought up 1 node, 2 CPUs
+[    0.223502] SMP: Total of 2 processors activated.
+[    0.223634] CPU features: detected: GIC system register CPU interface
+[    0.223663] CPU features: detected: 32-bit EL0 Support
+[    0.390487] CPU: All CPU(s) started at EL1
+[    0.392089] alternatives: patching kernel code
+[    0.394100] scm_enable_mem_protection: SCM call failed
+[    0.419926] Registered cp15_barrier emulation handler
+[    0.420198] Registered setend emulation handler
+[    0.425880] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.426596] futex hash table entries: 2048 (order: 6, 262144 bytes)
+[    0.431655] pinctrl core: initialized pinctrl subsystem
+[    0.432908] regulator: Failed to create debugfs directory
+[    0.446787] NET: Registered protocol family 16
+[    0.455101] schedtune: configured to support 6 boost groups
+[    0.465311] cpuidle: using governor menu
+[    0.465903] cpuidle: using governor qcom
+[    0.467657] NET: Registered protocol family 42
+[    0.470577] vdso: 2 pages (1 code @         (ptrval), 1 data @         (ptrval))
+[    0.471391] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.482533] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.489259] Serial: AMBA PL011 UART driver
+[    0.495054] exit: IPA_USB init success!
+[    0.506570] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 6, base_baud = 0) is a PL011 rev1

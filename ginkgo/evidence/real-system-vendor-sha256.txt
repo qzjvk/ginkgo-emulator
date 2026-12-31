@@ -1,0 +1,5 @@
+# Real ginkgo partitions used for the QEMU real-system boot (kept in /tmp/opencode/ginkgo-real, not redistributed)
+# system 4831838208 bytes
+70971ef026150a686a29619fad6674e27fcc515d0ffb4f40390870f5c357f266  /tmp/opencode/ginkgo-real/system.img
+# vendor 1610612736 bytes
+300664c0a518dcf3e9671369bd8ccd3175220c78b69850bf732a1ffea22f7fdd  /tmp/opencode/ginkgo-real/vendor.img

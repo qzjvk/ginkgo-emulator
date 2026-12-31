@@ -1,0 +1,3 @@
+seconds=12 smp=2 mem=2G pc=ffffff80128287fc psci_calls=198
+monitor: /path/to/phone-emu/ginkgo/emulator/build/kernel-monitor.log
+intlog:  /path/to/phone-emu/ginkgo/emulator/build/kernel-int.log

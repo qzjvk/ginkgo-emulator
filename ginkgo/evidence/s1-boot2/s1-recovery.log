@@ -1,0 +1,10 @@
+== S1 static firmware manifest: 1 files ==
+recovery.img                                     android-boot-v2        67108864 B  kernel 19559877 B gzip->50749464 B; ramdisk 16194392 B gzip->37652224 B cpio(5); dtb_size=344064
+
+manifest: <private-dump>/s1-recovery/manifest.json
+table:    <private-dump>/s1-recovery/manifest.tsv
+
+BOOT: Android 17.0.0 (2026-12), page=4096, kernel_addr=0x8000, ramdisk_addr=0x1000000
+KERNEL: gzip -> 50749464 B; ARM64 Image header={'text_offset': '0x80000', 'image_size': '0x3401000', 'flags': '0xa', 'magic': 'ARMd'}
+IKCONFIG: Linux/arm64 4.14.357-openela Kernel Configuration (157985 B, sha256=db5d2a36f04ec317...) selected={'CONFIG_ARM64_PAGE_SHIFT': '12', 'CONFIG_SMP': 'y', 'CONFIG_IKCONFIG': 'y', 'CONFIG_ARCH_QCOM': 'y', 'CONFIG_ARM64_VA_BITS': '39', 'CONFIG_NR_CPUS': '8', 'CONFIG_HZ': '100', 'CONFIG_CMDLINE': '"cgroup_disable=pressure"', 'CONFIG_SERIAL_MSM_GENI': 'y', 'CONFIG_ARM_ARCH_TIMER': 'y', 'CONFIG_ARM_GIC_V3': 'y', 'CONFIG_ARM_PSCI_FW': 'y', 'CONFIG_DEBUG_INFO': 'y', 'CONFIG_SECURITY_SELINUX': 'y'}
+RAMDISK: gzip -> 37652224 B cpio_entries=5

@@ -1,0 +1,976 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 4.14.357-openela-perf-ge51dd574901c-dirty (ff@ff) (gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1), GNU ld (GNU Binutils for Ubuntu) 2.46) #3 SMP PREEMPT Tue Dec 29 16:52:37 UTC 2026
+[    0.000000] Boot CPU: AArch64 Processor [410fd034]
+[    0.000000] Machine: Ginkgo QEMU bring-up machine (v0)
+[    0.000000] debug: ignoring loglevel setting.
+[    0.000000] cma: Reserved 16 MiB at 0x00000000ff000000
+[    0.000000] On node 0 totalpages: 1048576
+[    0.000000]   DMA zone: 8192 pages used for memmap
+[    0.000000]   DMA zone: 0 pages reserved
+[    0.000000]   DMA zone: 524288 pages, LIFO batch:31
+[    0.000000]   Normal zone: 8192 pages used for memmap
+[    0.000000]   Normal zone: 524288 pages, LIFO batch:31
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 23 pages/cpu s55064 r8192 d30952 u94208
+[    0.000000] pcpu-alloc: s55064 r8192 d30952 u94208 alloc=23*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 [0] 4 [0] 5 [0] 6 [0] 7 
+[    0.000000] CPU features: enabling workaround for ARM erratum 845719
+[    0.000000] CPU features: kernel page table isolation disabled by kernel configuration
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 1032192
+[    0.000000] Kernel command line: cgroup_disable=pressure console=ttyAMA0,115200 loglevel=7 ignore_loglevel nokaslr panic=-1 androidboot.hardware=qcom androidboot.console=ttyAMA0 androidboot.selinux=permissive androidboot.bootdevice=a007000.virtio_mmio androidboot.boot_devices=soc/a007000.virtio_mmio,soc/a006000.virtio_mmio,soc/a005000.virtio_mmio androidboot.partition_map=vdb,system;vda,vendor
+[    0.000000] I am goodix fingerprint
+[    0.000000] I am old board for imx582 camera
+[    0.000000] cgroup: Disabling pressure control group feature
+[    0.000000] log_buf_len individual max cpu contribution: 131072 bytes
+[    0.000000] log_buf_len total cpu_extra contributions: 917504 bytes
+[    0.000000] log_buf_len min size: 131072 bytes
+[    0.000000] log_buf_len: 1048576 bytes
+[    0.000000] early log buf free: 128764(98%)
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] Dentry cache hash table entries: 524288 (order: 10, 4194304 bytes)
+[    0.000000] Inode-cache hash table entries: 262144 (order: 9, 2097152 bytes)
+[    0.000000] mem auto-init: stack:off, heap alloc:on, heap free:off
+[    0.000000] software IO TLB: mapped [mem 0xfafff000-0xfefff000] (64MB)
+[    0.000000] Memory: 3981148K/4194304K available (22014K kernel code, 2990K rwdata, 12372K rodata, 2048K init, 3686K bss, 196772K reserved, 16384K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	RCU dyntick-idle grace-period acceleration is enabled.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x000000000f300000
+[    0.000000] 	Offload RCU callbacks from CPUs: .
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000121] sched_clock: 56 bits at 62MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.001223] clocksource: Switched to clocksource arch_sys_counter
+[    0.004752] kfence: initialized - using 524288 bytes for 63 objects at 0x        (ptrval)-0x        (ptrval)
+[    0.020131] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=625000)
+[    0.020478] pid_max: default: 32768 minimum: 301
+[    0.027191] LSM: Security Framework initializing
+[    0.028665] SELinux:  Initializing.
+[    0.030482] Mount-cache hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.030656] Mountpoint-cache hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.125148] NOHZ: local_softirq_pending 02
+[    0.127859] ASID allocator initialised with 65536 entries
+[    0.138689] Hierarchical SRCU implementation.
+[    0.152641] mem dump base table DT node does not exist
+[    0.162162] smp: Bringing up secondary CPUs ...
+[    0.193157] GICv3: CPU1: found redistributor 1 region 0:0x000000000f320000
+[    0.193841] CPU1: Booted secondary processor [410fd034]
+[    0.240053] GICv3: CPU2: found redistributor 2 region 0:0x000000000f340000
+[    0.240804] CPU2: Booted secondary processor [410fd034]
+[    0.276074] GICv3: CPU3: found redistributor 3 region 0:0x000000000f360000
+[    0.276641] CPU3: Booted secondary processor [410fd034]
+[    0.402989] GICv3: CPU4: found redistributor 4 region 0:0x000000000f380000
+[    0.403371] CPU4: Booted secondary processor [410fd034]
+[    0.424944] GICv3: CPU5: found redistributor 5 region 0:0x000000000f3a0000
+[    0.425291] CPU5: Booted secondary processor [410fd034]
+[    0.444124] GICv3: CPU6: found redistributor 6 region 0:0x000000000f3c0000
+[    0.444474] CPU6: Booted secondary processor [410fd034]
+[    0.468875] GICv3: CPU7: found redistributor 7 region 0:0x000000000f3e0000
+[    0.469159] CPU7: Booted secondary processor [410fd034]
+[    0.473906] smp: Brought up 1 node, 8 CPUs
+[    0.474091] SMP: Total of 8 processors activated.
+[    0.474250] CPU features: detected: GIC system register CPU interface
+[    0.475284] CPU features: detected: 32-bit EL0 Support
+[    2.792310] CPU: All CPU(s) started at EL1
+[    2.833538] alternatives: patching kernel code
+[    2.855398] scm_enable_mem_protection: SCM call failed
+[    2.900644] Registered cp15_barrier emulation handler
+[    2.901772] Registered setend emulation handler
+[    2.906181] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    2.906832] futex hash table entries: 2048 (order: 6, 262144 bytes)
+[    2.912513] pinctrl core: initialized pinctrl subsystem
+[    2.914292] regulator: Failed to create debugfs directory
+[    2.933754] NET: Registered protocol family 16
+[    2.971290] schedtune: configured to support 6 boost groups
+[    2.980763] cpuidle: using governor menu
+[    2.983183] cpuidle: using governor qcom
+[    2.987540] NET: Registered protocol family 42
+[    2.993854] vdso: 2 pages (1 code @         (ptrval), 1 data @         (ptrval))
+[    2.994237] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    3.028007] DMA: preallocated 256 KiB pool for atomic allocations
+[    3.037221] Serial: AMBA PL011 UART driver
+[    3.050402] exit: IPA_USB init success!
+[    3.077156] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 6, base_baud = 0) is a PL011 rev1
+[    3.097496] console [ttyAMA0] enabled
+[    3.662675] socinfo_init: Can't find SMEM_HW_SW_BUILD_ID; falling back on dummy values.
+[    3.664540] can't find qcom,msm-imem node
+[    3.664757] socinfo_print: v0.1, id=394, ver=0.1
+[    3.664943] pil: failed to find qcom,msm-imem-pil node
+[    3.671681] SCSI subsystem initialized
+[    3.673867] usbcore: registered new interface driver usbfs
+[    3.674564] usbcore: registered new interface driver hub
+[    3.675156] usbcore: registered new device driver usb
+[    3.676782] media: Linux media interface: v0.10
+[    3.677028] Linux video capture interface: v2.00
+[    3.724821] Advanced Linux Sound Architecture Driver Initialized.
+[    3.740603] Bluetooth: Core ver 2.22
+[    3.742183] NET: Registered protocol family 31
+[    3.742349] Bluetooth: HCI device and connection manager initialized
+[    3.742894] Bluetooth: HCI socket layer initialized
+[    3.743109] Bluetooth: L2CAP socket layer initialized
+[    3.743454] Bluetooth: SCO socket layer initialized
+[    3.757042] pcie:pcie_init.
+[    3.770704] clocksource: Switched to clocksource arch_sys_counter
+[    4.125968] VFS: Disk quotas dquot_6.6.0
+[    4.126656] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    4.128523] msm_bus_fabric_init_driver
+[    4.134552] NET: Registered protocol family 2
+[    4.138858] IP idents hash table entries: 65536 (order: 7, 524288 bytes)
+[    4.167542] TCP established hash table entries: 32768 (order: 6, 262144 bytes)
+[    4.169540] TCP bind hash table entries: 32768 (order: 7, 524288 bytes)
+[    4.170633] TCP: Hash tables configured (established 32768 bind 32768)
+[    4.174800] UDP hash table entries: 2048 (order: 4, 65536 bytes)
+[    4.175379] UDP-Lite hash table entries: 2048 (order: 4, 65536 bytes)
+[    4.178431] NET: Registered protocol family 1
+[    4.179733] PCI: CLS 0 bytes, default 128
+[    4.197705] Trying to unpack rootfs image as initramfs...
+[    4.260700] Freeing initrd memory: 3500K
+[    4.759573] audit: initializing netlink subsys (disabled)
+[    4.775454] audit: type=2000 audit(4.770:1): state=initialized audit_enabled=0 res=1
+[    4.776607] Initialise system trusted keyrings
+[    4.779833] workingset: timestamp_bits=45 max_order=20 bucket_order=0
+[    4.810000] Registering sdcardfs 0.1
+[    4.819702] fuse init (API version 7.26)
+[    5.037025] Key type asymmetric registered
+[    5.039535] Asymmetric key parser 'x509' registered
+[    5.115878] io scheduler noop registered
+[    5.142166] io scheduler cfq registered (default)
+[    5.144508] io scheduler mq-deadline registered
+[    5.144626] io scheduler kyber registered
+[    5.322448] msm_geni_serial_init: Driver initialized
+[    5.349933] diag: Pcie registration initiated for id: 0
+[    5.364579] diag: diag_pcie_register: failed registering pcie channels
+[    5.365106] diag: MUX: unable to register pcie operations for proc: 0, err: -22
+[    5.366138] diag: MUX: unable to register PCIe operations, continuing with USB registrations for proc: 0, err: -22
+[    5.540606] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    5.634803] brd: module loaded
+[    5.693038] loop: module loaded
+[    6.195033]  vdc: vdc1 vdc2 vdc3 vdc4 vdc5 vdc6 vdc7 vdc8 vdc9
+[    6.207484] zram: Added device: zram0
+[    6.223261] Ethernet Channel Bonding Driver: v3.7.1 (April 27, 2011)
+[    6.274772] wireguard: WireGuard 1.0.20220627 loaded. See www.wireguard.com for information.
+[    6.275184] wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+[    6.282607] tun: Universal TUN/TAP device driver, 1.6
+[    6.285825] PPP generic driver version 2.4.2
+[    6.287474] PPP BSD Compression module registered
+[    6.287735] PPP Deflate Compression module registered
+[    6.288466] PPP MPPE Compression module registered
+[    6.288654] NET: Registered protocol family 24
+[    6.289487] PPTP driver version 0.8.5
+[    6.299212] wcnss_pre_alloc_init: Failed to create debugfs dir
+[    6.299863] cnss_utils: Unable to create debugfs -19
+[    6.300031] CLD80211: Initializing
+[    6.302600] usbcore: registered new interface driver r8152
+[    6.303057] usbcore: registered new interface driver asix
+[    6.303431] usbcore: registered new interface driver ax88179_178a
+[    6.303674] usbcore: registered new interface driver cdc_ether
+[    6.303905] usbcore: registered new interface driver net1080
+[    6.304121] usbcore: registered new interface driver cdc_subset
+[    6.304400] usbcore: registered new interface driver zaurus
+[    6.306299] usbcore: registered new interface driver cdc_ncm
+[    6.317251] usbcore: registered new interface driver usb-storage
+[    6.317773] usbcore: registered new interface driver usb_ehset_test
+[    6.318038] usbcore: registered new interface driver lvs
+[    6.324225] diag: failed to find diag_dload imem node
+[    6.332819] usbcore: registered new interface driver xpad
+[    6.333190] [NVT-ts] nvt_driver_init 2476: start
+[    6.333410] [NVT-ts] nvt_driver_init 2493: Unknow Touch
+[    6.333616] [FTS_TS/E]fts_ts_init:Unknow Touch
+[    6.334169] Macle fpc1020_probe failed as fpsensor=2(1=fp)
+[    6.336314] gf_spi: status = 0x0
+[    6.336819] i2c /dev entries driver
+[    6.343419] msm_vidc:  err: Failed to create debugfs for msm_vidc
+[    6.348877] ------------[ cut here ]------------
+[    6.349918] WARNING: CPU: 1 PID: 1 at drivers/media/platform/msm/camera_v2/msm.c:427 msm_sd_register+0x1c0/0x280
+[    6.350474] Modules linked in:
+[    6.350946] CPU: 1 PID: 1 Comm: swapper/0 Not tainted 4.14.357-openela-perf-ge51dd574901c-dirty #3
+[    6.351119] Hardware name: Ginkgo QEMU bring-up machine (v0) (DT)
+[    6.351502] task:         (ptrval) task.stack:         (ptrval)
+[    6.351735] pc : msm_sd_register+0x1c0/0x280
+[    6.351872] lr : msm_sensor_init_module+0xd0/0x134
+[    6.351985] sp : ffffff801005bd60 pstate : 40400045
+[    6.352140] x29: ffffff801005bd60 x28: 0000000000000000 
+[    6.352326] x27: 0000000000000000 x26: 0000000000000000 
+[    6.352440] x25: ffffff80124bdc90 x24: ffffff80124ad0a0 
+[    6.352556] x23: ffffff80124ad060 x22: ffffff80129c9b10 
+[    6.352670] x21: ffffff80129c9b18 x20: ffffff80129c9630 
+[    6.352787] x19: ffffffc0f6d5c620 x18: 000000000000000a 
+[    6.352899] x17: 0000000000000000 x16: 000000000654c236 
+[    6.353016] x15: 0000000000000000 x14: ffffffffffffffff 
+[    6.353134] x13: 0000000000000000 x12: ffffffc0f6acd26d 
+[    6.353249] x11: ffffffffffffffff x10: ffffffc0f6acda1c 
+[    6.353412] x9 : 0000000000000000 x8 : ffffffc0f6d5c800 
+[    6.353523] x7 : 0000000000000000 x6 : 000000000000003f 
+[    6.353644] x5 : 0000000000000040 x4 : 0000000000000000 
+[    6.353765] x3 : 0000000000000000 x2 : 0000000000000000 
+[    6.353886] x1 : 0000000000020006 x0 : 0000000000000000 
+[    6.354131] 
+[    6.354131] PC: msm_sd_register+0x180/0x280:
+[    6.354307] 7cc0  a8c47bfd d65f03c0 f940b295 91080283 91050276 91056282 aa1603e0 aa1503e1
+[    6.355400] 7ce0  a9030fe2 97e844a7 3607f800 a9430fe2 f8160076 a9145662 f90002b6 17ffffbb
+[    6.355587] 7d00  d4210000 12800082 2a0203e0 a94153f3 a8c47bfd d65f03c0 aa1503e0 b90033e2
+[    6.355769] 7d20  97dd2163 b94033e2 f9407e60 b40001a0 b90033e2 97fd490f a9425bf5 b94033e2
+[    6.356044] 
+[    6.356044] LR: msm_sensor_init_module+0x90/0x134:
+[    6.356152] a314  321e0042 b900bc22 d2800002 52800001 97983a9f f9458a60 5281e1c1 72a00021
+[    6.356340] a334  b9004c01 91038001 f9002001 528000c1 72a00041 b9015801 91008000 979af5fc
+[    6.356522] a354  2a0003f4 34000080 f9458a60 9778cbd9 14000010 aa1503e0 979af335 d0ff36e0
+[    6.356704] a374  91298000 f90016a0 910162c2 f9458a60 9105e000 f85a0001 f900d435 b0ffde61
+[    6.358431] 
+[    6.358431] SP: 0xffffff801005bd20:
+[    6.358606] bd20  10b07d00 ffffff80 40400045 00000000 124bdc88 ffffff80 00000000 00000000
+[    6.358847] bd40  ffffffff ffffffff 1244a328 ffffff80 1005bd60 ffffff80 10b07d00 ffffff80
+[    6.359060] bd60  1005bda0 ffffff80 1244a354 ffffff80 129c9000 ffffff80 1244a284 ffffff80
+[    6.359285] bd80  2048b30e 00000000 4ba65500 dd1fd11a 00000000 00000000 00000000 00000000
+[    6.359571] 
+[    6.360082] Call trace:
+[    6.360300]  msm_sd_register+0x1c0/0x280
+[    6.360407]  msm_sensor_init_module+0xd0/0x134
+[    6.360520]  do_one_initcall+0x4c/0x298
+[    6.360603]  kernel_init_freeable+0x2ac/0x344
+[    6.360697]  kernel_init+0x10/0xfc
+[    6.360763]  ret_from_fork+0x10/0x28
+[    6.361030] ---[ end trace 6c2f31982eafd664 ]---
+[    6.367043] ------------[ cut here ]------------
+[    6.367368] WARNING: CPU: 1 PID: 1 at drivers/media/platform/msm/camera_v2/msm.c:427 msm_sd_register+0x1c0/0x280
+[    6.367549] Modules linked in:
+[    6.367773] CPU: 1 PID: 1 Comm: swapper/0 Tainted: G        W       4.14.357-openela-perf-ge51dd574901c-dirty #3
+[    6.367958] Hardware name: Ginkgo QEMU bring-up machine (v0) (DT)
+[    6.368093] task:         (ptrval) task.stack:         (ptrval)
+[    6.368217] pc : msm_sd_register+0x1c0/0x280
+[    6.368340] lr : msm_buf_mngr_init+0xd0/0x198
+[    6.368432] sp : ffffff801005bd50 pstate : 40400045
+[    6.368526] x29: ffffff801005bd50 x28: 0000000000000000 
+[    6.368636] x27: 0000000000000000 x26: 0000000000000000 
+[    6.368755] x25: ffffff80124bdce8 x24: ffffff80124ad0a0 
+[    6.368855] x23: ffffff80129ee9b8 x22: ffffff80129ee9b0 
+[    6.368945] x21: ffffff801220ebe8 x20: ffffff80129c9630 
+[    6.369034] x19: ffffffc0f6d5c618 x18: 000000000000000a 
+[    6.369128] x17: 0000000000000000 x16: 00000000d1b0ceb5 
+[    6.369220] x15: 0000000000000000 x14: ffffffffffffffff 
+[    6.369344] x13: 0000000000000000 x12: ffffffc0f6acd26a 
+[    6.369468] x11: 0000000000000000 x10: 0000000000000000 
+[    6.369598] x9 : ffffff8010a69280 x8 : 0000000000000000 
+[    6.369723] x7 : ffffff8010a68600 x6 : ffffff8010a68660 
+[    6.369848] x5 : 0000000000000000 x4 : 0000000000000000 
+[    6.369969] x3 : 0000000000000000 x2 : 0000000000000000 
+[    6.370094] x1 : 0000000000040000 x0 : 0000000000000000 
+[    6.370258] 
+[    6.370258] PC: msm_sd_register+0x180/0x280:
+[    6.370393] 7cc0  a8c47bfd d65f03c0 f940b295 91080283 91050276 91056282 aa1603e0 aa1503e1
+[    6.370664] 7ce0  a9030fe2 97e844a7 3607f800 a9430fe2 f8160076 a9145662 f90002b6 17ffffbb
+[    6.370886] 7d00  d4210000 12800082 2a0203e0 a94153f3 a8c47bfd d65f03c0 aa1503e0 b90033e2
+[    6.371163] 7d20  97dd2163 b94033e2 f9407e60 b40001a0 b90033e2 97fd490f a9425bf5 b94033e2
+[    6.371444] 
+[    6.371444] LR: msm_buf_mngr_init+0x90/0x198:
+[    6.371575] aa64  321e0000 b900b420 91006020 f9007401 52800001 979838ca f944da80 5281e021
+[    6.371809] aa84  72a00021 91006000 b9002c01 91018261 f9005801 52a00081 b9013801 979af428
+[    6.372048] aaa4  2a0003f5 34000240 91020263 2a0003e4 aa0303e1 528072c2 d0ffdea0 91136000
+[    6.372293] aac4  97c3716f 14000023 d4210000 91020263 52806fa2 aa0303e1 d0ffdea0 12800175
+[    6.372505] 
+[    6.372505] SP: 0xffffff801005bd10:
+[    6.372600] bd10  10b07d00 ffffff80 40400045 00000000 1220ebe8 ffffff80 00000000 00000000
+[    6.372782] bd30  ffffffff ffffffff 1244aa7c ffffff80 1005bd50 ffffff80 10b07d00 ffffff80
+[    6.372976] bd50  1005bd90 ffffff80 1244aaa4 ffffff80 11a1b560 ffffff80 129ee000 ffffff80
+[    6.373152] bd70  1218bcd0 ffffff80 11519d60 ffffff80 00000000 00000000 00000000 00000000
+[    6.373372] 
+[    6.373418] Call trace:
+[    6.373509]  msm_sd_register+0x1c0/0x280
+[    6.373603]  msm_buf_mngr_init+0xd0/0x198
+[    6.373705]  do_one_initcall+0x4c/0x298
+[    6.373795]  kernel_init_freeable+0x2ac/0x344
+[    6.373905]  kernel_init+0x10/0xfc
+[    6.373976]  ret_from_fork+0x10/0x28
+[    6.374124] ---[ end trace 6c2f31982eafd665 ]---
+[    6.375260] CAM-BUFMGR msm_buf_mngr_init:918 msm_buf_mngr_init: msm_sd_register error = -5
+[    6.382467] device-mapper: uevent: version 1.0.3
+[    6.388538] device-mapper: ioctl: 4.37.0-ioctl (2017-09-20) initialised: dm-devel@redhat.com
+[    6.426704] sdhci: Secure Digital Host Controller Interface driver
+[    6.427099] sdhci: Copyright(c) Pierre Ossman
+[    6.427253] sdhci-pltfm: SDHCI platform and OF driver helper
+[    6.430065] hidraw: raw HID events driver (C) Jiri Kosina
+[    6.435719] usbcore: registered new interface driver usbhid
+[    6.436036] usbhid: USB HID core driver
+[    6.437453] ashmem: initialized
+[    6.439361] wlan_hdd_state wlan major(236) initialized
+[    6.449853] usbcore: registered new interface driver snd-usb-audio
+[    6.462986] rmnet_perf_init(): initializing rmnet_perf
+[    6.464542] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = lo
+[    6.464796] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = bond0
+[    6.464917] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = dummy0
+[    6.465075] rmnet_shs_module_init(): Starting rmnet SHS module
+[    6.493093] servloc: init_service_locator: Service Locator not enabled
+[    6.493571] servloc: pd_locator_work: Unable to connect to service locator!, rc = -19
+[    6.507531] GACT probability NOT on
+[    6.508283] Mirror/redirect action on
+[    6.508897] u32 classifier
+[    6.508981]     Actions configured
+[    6.509629] Netfilter messages via NETLINK v0.30.
+[    6.527127] nf_conntrack version 0.5.0 (16384 buckets, 65536 max)
+[    6.532505] ctnetlink v0.93: registering with nfnetlink.
+[    6.540307] xt_time: kernel timezone is -0000
+[    6.542767] gre: GRE over IPv4 demultiplexor driver
+[    6.543020] IPv4 over IPsec tunneling driver
+[    6.547773] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = ip_vti0
+[    6.561920] ip_tables: (C) 2000-2006 Netfilter Core Team
+[    6.586759] arp_tables: arp_tables: (C) 2002 David S. Miller
+[    6.608173] Initializing XFRM netlink socket
+[    6.610498] IPsec XFRM device driver
+[    6.630071] NET: Registered protocol family 10
+[    6.705023] Segment Routing with IPv6
+[    6.707709] mip6: Mobile IPv6
+[    6.708312] ip6_tables: (C) 2000-2006 Netfilter Core Team
+[    6.733059] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = ip6_vti0
+[    6.738410] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    6.742559] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = sit0
+[    6.752589] rmnet_perf_config_notify_cb(): rmnet_perf netdevice register, name = ip6tnl0
+[    6.754878] NET: Registered protocol family 17
+[    6.757707] NET: Registered protocol family 15
+[    6.759269] Ebtables v2.0 registered
+[    6.761982] l2tp_core: L2TP core driver, V2.0
+[    6.762733] l2tp_ppp: PPPoL2TP kernel driver, V2.0
+[    6.762960] l2tp_ip: L2TP IP encapsulation support (L2TPv3)
+[    6.763444] l2tp_netlink: L2TP netlink interface
+[    6.763853] l2tp_eth: L2TP ethernet pseudowire support (L2TPv3)
+[    6.763998] l2tp_ip6: L2TP IP encapsulation support for IPv6 (L2TPv3)
+[    6.766416] sctp: Hash tables configured (bind 256/256)
+[    6.776182] core_ctl: Creating CPU group 0
+[    6.776561] core_ctl: HW configuration not supported
+[    6.776714] core_ctl: unable to create core ctl group: -22
+[    6.778709] registered taskstats version 1
+[    6.779146] Loading compiled-in X.509 certificates
+[    6.780313] Key type ._fscrypt registered
+[    6.780465] Key type .fscrypt registered
+[    6.780585] Key type fscrypt-provisioning registered
+[    6.808265] Error: swapper/0: fastrpc_device_init: failed to create debugfs root dir
+[    6.818022] hctosys: unable to open rtc device (rtc0)
+[    6.820410] ipa-wan ipa3_wwan_init:4917 ipa3_ctx was not initialized
+[    6.822079] ipa_get_ipc_logbuf:3418 IPA HW is not supported
+[    6.822326] ipa_get_ipc_logbuf_low:3431 IPA HW is not supported
+[    6.826094] RNDIS_IPA module is loaded.
+[    6.830644] ALSA device list:
+[    6.831572]   No soundcards found.
+[    6.843210] uart-pl011 9000000.pl011: no DMA platform data
+[    7.122899] Freeing unused kernel memory: 2048K
+[    7.868063] init: init first stage started!
+[    7.886564] init: Unable to open /lib/modules, skipping module loading.
+[    7.937868] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[    8.694180] init: AVB is not enabled, skip verity setup for '/metadata'
+[    8.729353] init: [libfs_mgr] superblock s_max_mnt_count:65535,/dev/block/by-name/metadata
+[    8.735323] init: [libfs_mgr] Filesystem on /dev/block/by-name/metadata was not cleanly shutdown; state flags: 0x1, incompat feature flags: 0x22c6
+[    9.027984] EXT4-fs (vdc2): recovery complete
+[    9.035393] EXT4-fs (vdc2): mounted filesystem with ordered data mode. Opts: errors=remount-ro
+[    9.042023] init: [libfs_mgr] check_fs(): mount(/dev/block/by-name/metadata,/metadata,ext4)=0: Success
+[    9.297234] init: [libfs_mgr] umount_retry(): unmount(/metadata) succeeded
+[    9.303857] init: [libfs_mgr] Not running /system/bin/e2fsck on /dev/block/vdc2 (executable not in system image)
+[    9.325626] init: [libfs_mgr] fsck on /metadata took 583ms
+[    9.405741] EXT4-fs (vdc2): mounting with "discard" option, but the device does not support discard
+[    9.406072] EXT4-fs (vdc2): mounted filesystem with ordered data mode. Opts: discard
+[    9.560691] EXT4-fs (vdb): mounting with "discard" option, but the device does not support discard
+[    9.561966] EXT4-fs (vdb): mounted filesystem without journal. Opts: barrier=1,discard
+[    9.744865] EXT4-fs (vda): mounted filesystem without journal. Opts: barrier=1
+[   10.027484] init: 12 output lines suppressed due to ratelimiting
+[   10.208812] random: init: uninitialized urandom read (40 bytes read)
+[   11.353639] random: init: uninitialized urandom read (40 bytes read)
+[   12.290807] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[   12.505866] init: Skipping mount of system_ext, system is not dynamic.
+[   12.507326] init: Skipping mount of product, system is not dynamic.
+[   12.519075] init: Opening SELinux policy
+[   12.719463] init: Loading SELinux policy
+[   12.775567] SELinux: 32768 avtab hash slots, 95792 rules.
+[   12.932036] SELinux: 32768 avtab hash slots, 95792 rules.
+[   12.937316] SELinux:  1 users, 4 roles, 3820 types, 0 bools, 1 sens, 1024 cats
+[   12.937690] SELinux:  108 classes, 95792 rules
+[   12.986807] SELinux:  policy capability network_peer_controls=1
+[   12.987246] SELinux:  policy capability open_perms=1
+[   12.987373] SELinux:  policy capability extended_socket_class=1
+[   12.987504] SELinux:  policy capability always_check_network=0
+[   12.987606] SELinux:  policy capability cgroup_seclabel=0
+[   12.987721] SELinux:  policy capability nnp_nosuid_transition=1
+[   12.987952] SELinux:  unknown policy capability 9
+[   12.988064] SELinux:  unknown policy capability 12
+[   13.394319] audit: type=1403 audit(13.390:2): policy loaded auid=4294967295 ses=4294967295
+[   13.632788] selinux: SELinux: Loaded file context from:
+[   13.633871] selinux: 		/system/etc/selinux/plat_file_contexts
+[   13.634426] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   13.634773] selinux: 		/product/etc/selinux/product_file_contexts
+[   13.635094] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   13.768738] init: 1 output lines suppressed due to ratelimiting
+[   13.790017] random: init: uninitialized urandom read (40 bytes read)
+[   14.208273] random: init: uninitialized urandom read (40 bytes read)
+[   14.399138] init: init second stage started!
+[   15.308714] selinux: SELinux: Loaded file context from:
+[   15.309640] selinux: 		/system/etc/selinux/plat_file_contexts
+[   15.310114] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   15.312116] selinux: 		/product/etc/selinux/product_file_contexts
+[   15.312634] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   15.312930] selinux: 		/odm/etc/selinux/odm_file_contexts
+[   17.085803] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[   17.406331] init: Overriding previous property 'ro.config.notification_sound':'OnTheHunt.ogg' with new value 'Argon.ogg'
+[   17.407332] init: Overriding previous property 'ro.config.alarm_alert':'Alarm_Classic.ogg' with new value 'Hassium.ogg'
+[   18.708227] random: init: uninitialized urandom read (40 bytes read)
+[   19.030874] random: init: uninitialized urandom read (40 bytes read)
+[   19.419962] init: No user specified for service 'audioshell_service', so it is root.
+[   19.427488] init: Parsing file /vendor/etc/init/exfat.rc...
+[   19.429696] init: Unable to read config file '/vendor/etc/init/exfat.rc': open() failed: No such file or directory
+[   19.434950] init: Parsing file /vendor/etc/init/hw/init.device.rc...
+[   19.444265] init: Added '/vendor/etc/init/hw/init.fingerprint.rc' to import list
+[   19.456432] init: Parsing file /vendor/etc/init/hw/init.fingerprint.rc...
+[   19.468071] init: Parsing file /system/etc/init/hw/init.usb.configfs.rc...
+[   19.492208] init: Parsing file /system/etc/init/hw/init.zygote64_32.rc...
+[   19.497751] init: Added '/system/etc/init/hw/init.zygote64.rc' to import list
+[   19.528209] init: Parsing file /system/etc/init/hw/init.zygote64.rc...
+[   20.936043] cgroup: cgroup2: unknown option "memory_recursiveprot"
+[   22.021299] random: ueventd: uninitialized urandom read (40 bytes read)
+[   22.600471] random: apexd: uninitialized urandom read (40 bytes read)
+[   22.637730] random: ueventd: uninitialized urandom read (40 bytes read)
+[   22.868519] ueventd: ueventd started!
+[   22.988567] selinux: SELinux: Loaded file context from:
+[   22.989114] selinux: 		/system/etc/selinux/plat_file_contexts
+[   22.989398] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   22.989665] selinux: 		/product/etc/selinux/product_file_contexts
+[   22.989914] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   22.990151] selinux: 		/odm/etc/selinux/odm_file_contexts
+[   23.008803] ueventd: Parsing file /system/etc/ueventd.rc...
+[   23.016533] ueventd: Added '/vendor/etc/ueventd.rc' to import list
+[   23.017292] ueventd: Added '/odm/etc/ueventd.rc' to import list
+[   23.334468] random: apexd: uninitialized urandom read (40 bytes read)
+[   23.949163] apexd: Started. subcommand = --bootstrap
+[   23.957330] apexd: File-backed mount is disabled: ro.boot.veritymode=
+[   23.983928] apexd-bootstrap: Scanning /odm/apex for pre-installed ApexFiles
+[   23.986340] apexd-bootstrap: /odm/apex does not exist. Skipping
+[   23.986890] apexd-bootstrap: Scanning /vendor/apex for pre-installed ApexFiles
+[   23.987709] apexd-bootstrap: /vendor/apex does not exist. Skipping
+[   23.988141] apexd-bootstrap: Scanning /product/apex for pre-installed ApexFiles
+[   23.989082] apexd-bootstrap: /product/apex does not exist. Skipping
+[   23.989511] apexd-bootstrap: Scanning /system_ext/apex for pre-installed ApexFiles
+[   24.006077] apexd-bootstrap: Found pre-installed APEX /system_ext/apex/com.android.hardware.biometrics.fingerprint.virtual.apex
+[   25.173841] hrtimer: interrupt took 38331840 ns
+[   28.042389] EXT4-fs (loop1): mounted filesystem without journal. Opts: 
+[   28.105696] EXT4-fs (loop3): mounted filesystem without journal. Opts: 
+[   28.129878] EXT4-fs (loop2): mounted filesystem without journal. Opts: 
+[   28.184873] EXT4-fs (loop0): mounted filesystem without journal. Opts: 
+[   28.457343] apexd: 48 output lines suppressed due to ratelimiting
+[   28.623167] init: Service 'apexd-bootstrap' (pid 264) exited with status 0 waiting took 6.248000 seconds
+[   28.624343] init: Sending SIGKILL to service 'apexd-bootstrap' (pid 264) process group...
+[   28.639587] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_264
+[   30.639589] init: linkerconfig generated /linkerconfig with mounted APEX modules info
+[   30.643184] init: Command 'perform_apex_config' action=early-init (/system/etc/init/hw/init.rc:92) took 1402ms and succeeded
+[   30.839282] init: processing action (ro.boot.bootchart.enabled= && early-init) from (/system/etc/init/hw/init.rc:113)
+[   30.844883] init: processing action (early-init) from (/init.environ.rc:2)
+[   30.866556] init: processing action (early-init) from (/vendor/etc/init/hw/init.qcom.rc:32)
+[   31.028772] init: Command 'symlink /vendor/firmware_mnt /firmware' action=early-init (/vendor/etc/init/hw/init.qcom.rc:34) took 160ms and failed: symlink() failed: Read-only file system
+[   31.038667] init: Command 'symlink /vendor/bt_firmware /bt_firmware' action=early-init (/vendor/etc/init/hw/init.qcom.rc:35) took 7ms and failed: symlink() failed: Read-only file system
+[   35.229860] main[367]: Starting aconfigd_system command: EarlyPlatformInit
+[   35.230798] main[367]: Starting early-init platform init
+[   35.233478] ueventd: Coldboot took 12.038 seconds
+[   35.269690] aconfigd_rust::utils[367]: build fingerprint is: xiaomi/ginkgo_eea/ginkgo:11/RKQ1.201004.002/V12.5.12.0.RCOEUXM:user/release-keys
+[   35.272314] aconfigd_rust::aconfigd[367]: device build fingerprint xiaomi/ginkgo_eea/ginkgo:11/RKQ1.201004.002/V12.5.12.0.RCOEUXM:user/release-keys
+[   35.274403] aconfigd_rust::utils[367]: security patch date is: 2026-12-01
+[   35.275254] aconfigd_rust::aconfigd[367]: device security patch 2026-12-01
+[   35.355659] aconfigd_rust::storage_files[367]: create vendor storage files object from pb entry
+[   35.373162] aconfigd_rust::storage_files[367]: create system_ext storage files object from pb entry
+[   35.378937] aconfigd_rust::storage_files[367]: create system storage files object from pb entry
+[   35.385129] aconfigd_rust::storage_files[367]: create product storage files object from pb entry
+[   36.052744] aconfigd-system: 14 output lines suppressed due to ratelimiting
+[   36.058568] init: Service 'early_system_aconfigd_platform_init' (pid 367) exited with status 0 waiting took 3.359000 seconds
+[   36.059528] init: Sending SIGKILL to service 'early_system_aconfigd_platform_init' (pid 367) process group...
+[   36.066677] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_367
+[   36.107113] init: processing action (ro.product.debugfs_restrictions.enabled=true && early-init) from (/system/etc/init/init-debug.rc:10)
+[   36.114098] init: processing action (early-init) from (/system/etc/init/kcmdlinemodprobe.rc:16)
+[   36.124570] init: starting service 'exec 2 (/system/bin/kcmdlinemodprobe)'...
+[   36.186810] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_369
+[   36.257547] init: ... started service 'exec 2 (/system/bin/kcmdlinemodprobe)' has pid 369
+[   36.259163] init: SVC_EXEC service 'exec 2 (/system/bin/kcmdlinemodprobe)' pid 369 (uid 0 gid 0+0 context default) started; waiting...
+[   36.272537] init: Command 'exec -- /system/bin/kcmdlinemodprobe' action=early-init (/system/etc/init/kcmdlinemodprobe.rc:17) took 149ms and succeeded
+[   38.537757] prng_seeder: Hanging forever because setup failed: Timed out initializing conditioner
+[   38.537757] 
+[   38.538654] Caused by:
+[   38.539237]     0: Failed to get conditioned entropy in new
+[   38.539568]     1: HWRNG read failed
+[   38.540048]     2: No such device (os error 19)
+[   42.763949] init: Service 'exec 3 (/vendor/bin/init.qti.qcv.sh)' (pid 373) exited with status 0 waiting took 2.525000 seconds
+[   42.764931] init: Sending SIGKILL to service 'exec 3 (/vendor/bin/init.qti.qcv.sh)' (pid 373) process group...
+[   42.770005] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_373
+[   42.787163] init: Command 'setprop ro.boot.product.vendor.sku ${ro.vendor.qti.soc_name}' action=early-init (/vendor/etc/init/init.qti.qcv.rc:11) took 6ms and failed: property 'ro.vendor.qti.soc_name' doesn't exist while expanding '${ro.vendor.qti.soc_name}'
+[   42.792020] init: processing action (ConnectEarlyStageSnapuserd) from (<Builtin Action>:0)
+[   42.795719] init: processing action (wait_for_coldboot_done) from (<Builtin Action>:0)
+[   42.798455] init: start_waiting_for_property("ro.cold_boot_done", "true"): already set
+[   42.803366] init: processing action (CheckTradeInModeStatus) from (<Builtin Action>:0)
+[   42.816535] init: processing action (SetMmapRndBits) from (<Builtin Action>:0)
+[   42.851975] init: processing action (KeychordInit) from (<Builtin Action>:0)
+[   43.339512] Trying to create more than 6 SchedTune boosting groups
+[   44.472576] Registered swp emulation handler
+[   47.192057] logd: libprocessgroup: A JoinCgroup action in the SystemMemoryProcess profile is used for controller memory in the cgroup v2 hierarchy and will be ignored
+[   48.087037] init: Command 'write /dev/stune/foreground/schedtune.colocate 0' action=init (/vendor/etc/init/hw/init.target.rc:41) took 119ms and succeeded
+[   48.250047] init: Command 'write /dev/stune/top-app/schedtune.colocate 1' action=init (/vendor/etc/init/hw/init.target.rc:42) took 123ms and succeeded
+[   48.392122] init: wait for '/dev/block/platform/soc/a007000.virtio_mmio' took 47ms
+[   48.430675] init: Command 'wait /dev/block/platform/soc/${ro.boot.bootdevice}' action=init (/vendor/etc/init/hw/init.target.rc:44) took 116ms and succeeded
+[   48.496699] logd.auditd: start
+[   48.522496] logd.klogd: 48499529888
+[   48.549376] init: Command 'symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice' action=init (/vendor/etc/init/hw/init.target.rc:45) took 104ms and succeeded
+[   48.560839] init: processing action (init) from (/vendor/etc/init/hw/init.target.rc:105)
+[   48.921594] init: Command 'write /dev/cpuset/background/cpus 0-5' action=init (/vendor/etc/init/hw/init.target.rc:109) took 286ms and succeeded
+[   49.111047] init: Command 'write /dev/cpuset/system-background/cpus 0-5' action=init (/vendor/etc/init/hw/init.target.rc:110) took 117ms and succeeded
+[   49.195974] init: Command 'write /dev/cpuset/restricted/cpus 2-5' action=init (/vendor/etc/init/hw/init.target.rc:111) took 62ms and succeeded
+[   49.203112] servicemanager: Starting sm instance on /dev/binder
+[   49.338627] init: Command 'write /dev/stune/foreground/schedtune.prefer_idle 1' action=init (/vendor/etc/init/hw/init.target.rc:112) took 133ms and succeeded
+[   49.388591] logd: Loaded bug_map file: /system_ext/etc/selinux/bug_map
+[   49.390813] logd: Loaded bug_map file: /vendor/etc/selinux/selinux_denial_metadata
+[   49.394587] init: Command 'write /dev/stune/foreground/schedtune.prefer_high_cap 1' action=init (/vendor/etc/init/hw/init.target.rc:113) took 40ms and failed: Unable to write to file '/dev/stune/foreground/schedtune.prefer_high_cap': open() failed: Permission denied
+[   49.423187] logd: Loaded bug_map file: /system/etc/selinux/bug_map
+[   49.529646] SELinux: SELinux: Loaded service context from:
+[   49.535870] SELinux: 		/system/etc/selinux/plat_service_contexts
+[   49.536779] SELinux: 		/system_ext/etc/selinux/system_ext_service_contexts
+[   49.538012] SELinux: 		/product/etc/selinux/product_service_contexts
+[   49.538963] SELinux: 		/vendor/etc/selinux/vendor_service_contexts
+[   49.540346] SELinux: 		/odm/etc/selinux/odm_service_contexts
+[   50.116238] vndservicemanager: Starting sm instance on /dev/vndbinder
+[   50.364272] SELinux: SELinux: Loaded vndservice context from:
+[   50.364819] SELinux: 		/vendor/etc/selinux/vndservice_contexts
+[   53.113264] init: starting service 'vendor.qseecomd'...
+[   53.289488] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_392
+[   53.527035] init: ... started service 'vendor.qseecomd' has pid 392
+[   53.527828] init: Command 'start vendor.qseecomd' action=init (/vendor/etc/init/qseecomd.rc:6) took 454ms and succeeded
+[   53.533962] init: processing action (init) from (/vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc:8)
+[   53.568118] init: starting service 'qseecom-service'...
+[   53.623642] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_393
+[   53.995983] init: ... started service 'qseecom-service' has pid 393
+[   54.014116] init: Command 'start qseecom-service' action=init (/vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc:9) took 460ms and succeeded
+[   54.036920] init: processing action (CopyRollbackLogs) from (<Builtin Action>:0)
+[   58.569936] init: Command 'write /proc/sys/kernel/sched_schedstats 1' action=late-init (/system/etc/init/atrace.rc:10) took 509ms and succeeded
+[   58.886469] init: Service 'vendor.qseecomd' (pid 392) exited with status 255
+[   58.908047] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 392) process group...
+[   58.920721] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_392
+[   58.984066] init: starting service 'vendor.qseecomd'...
+[   59.056305] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_398
+[   59.493564] init: ... started service 'vendor.qseecomd' has pid 398
+[   61.478858] init: Command 'chmod 0666 /sys/kernel/tracing/events/thermal/cdev_update/enable' action=late-init (/system/etc/init/atrace.rc:229) took 130ms and succeeded
+[   61.863312] init: Command 'chmod 0666 /sys/kernel/tracing/per_cpu/cpu6/trace' action=late-init (/system/etc/init/atrace.rc:251) took 91ms and succeeded
+[   62.562724] init: Command 'copy /system/etc/ftrace_synthetic_events.conf /sys/kernel/tracing/synthetic_events' action=late-init (/system/etc/init/atrace.rc:290) took 150ms and failed: Could not write to output file '/sys/kernel/tracing/synthetic_events': open() failed: Permission denied
+[   63.689376] init: [libfs_mgr] superblock s_max_mnt_count:65535,/dev/block/bootdevice/by-name/cache
+[   63.727313] init: [libfs_mgr] Filesystem on /dev/block/bootdevice/by-name/cache was not cleanly shutdown; state flags: 0x1, incompat feature flags: 0x22c6
+[   64.653307] EXT4-fs (vdc5): recovery complete
+[   64.682245] EXT4-fs (vdc5): mounted filesystem with ordered data mode. Opts: errors=remount-ro
+[   64.690179] init: [libfs_mgr] check_fs(): mount(/dev/block/bootdevice/by-name/cache,/cache,ext4)=0: Success
+[   64.872710] EXT4-fs (vdc5): errors=remount-ro for active namespaces on umount 0
+[   65.044660] init: [libfs_mgr] umount_retry(): unmount(/cache) succeeded
+[   65.099431] init: [libfs_mgr] Running /system/bin/e2fsck on /dev/block/vdc5
+[   68.263017] e2fsck: e2fsck 1.47.2 (1-Jan-2025)
+[   68.329337] type=1400 audit(68.250:3): avc:  denied  { read } for  comm="e2fsck" name="vdc5" dev="tmpfs" ino=11295 scontext=u:r:fsck:s0 tcontext=u:object_r:vd_device:s0 tclass=blk_file permissive=1
+[   68.336002] type=1400 audit(68.260:4): avc:  denied  { open } for  comm="e2fsck" path="/dev/block/vdc5" dev="tmpfs" ino=11295 scontext=u:r:fsck:s0 tcontext=u:object_r:vd_device:s0 tclass=blk_file permissive=1
+[   68.362251] type=1400 audit(68.270:5): avc:  denied  { write } for  comm="e2fsck" name="vdc5" dev="tmpfs" ino=11295 scontext=u:r:fsck:s0 tcontext=u:object_r:vd_device:s0 tclass=blk_file permissive=1
+[   68.402894] type=1400 audit(68.330:6): avc:  denied  { ioctl } for  comm="e2fsck" path="/dev/block/vdc5" dev="tmpfs" ino=11295 ioctlcmd=0x127c scontext=u:r:fsck:s0 tcontext=u:object_r:vd_device:s0 tclass=blk_file permissive=1
+[   68.758510] e2fsck: Pass 1: Checking inodes, blocks, and sizes
+[   69.065554] e2fsck: Pass 2: Checking directory structure
+[   69.377186] e2fsck: Pass 3: Checking directory connectivity
+[   69.382082] e2fsck: Pass 4: Checking reference counts
+[   69.440631] e2fsck: Pass 5: Checking group summary information
+[   69.782810] e2fsck: /dev/block/bootdevice/by-name/cache: 15/8192 files (6.7% non-contiguous), 1586/8192 blocks
+[   70.183432] init: [libfs_mgr] fsck on /cache took 6325ms
+[   70.367148] EXT4-fs (vdc5): mounted filesystem with ordered data mode. Opts: barrier=1
+[   70.384116] init: [libfs_mgr] __mount(source=/dev/block/bootdevice/by-name/cache,target=/cache,type=ext4)=0: Success
+[   70.822459] init: [libfs_mgr] __mount(source=/dev/block/bootdevice/by-name/bluetooth,target=/vendor/bt_firmware,type=vfat)=0: Success
+[   70.880223] init: [libfs_mgr] superblock s_max_mnt_count:65535,/dev/block/bootdevice/by-name/dsp
+[   71.015881] EXT4-fs (vdc7): mounted filesystem with ordered data mode. Opts: barrier=1
+[   71.017671] init: [libfs_mgr] __mount(source=/dev/block/bootdevice/by-name/dsp,target=/vendor/dsp,type=ext4)=0: Success
+[   71.135989] cutils-trace: Error opening trace file: No such file or directory (2)
+[   71.210146] libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[   71.274837] servicemanager: getDeviceHalManifest: Reading VINTF information.
+[   71.303675] init: [libfs_mgr] __mount(source=/dev/block/bootdevice/by-name/modem,target=/vendor/firmware_mnt,type=vfat)=0: Success
+[   71.426956] init: [libfs_mgr] superblock s_max_mnt_count:65535,/dev/block/bootdevice/by-name/persist
+[   71.440912] init: [libfs_mgr] Filesystem on /dev/block/bootdevice/by-name/persist was not cleanly shutdown; state flags: 0x1, incompat feature flags: 0x22c6
+[   71.516509] servicemanager: Loaded APEX Infos from /bootstrap-apex/apex-info-list.xml
+[   71.529386] cutils-trace: Error opening trace file: No such file or directory (2)
+[   71.705183] servicemanager: Loaded APEX Infos from /bootstrap-apex/apex-info-list.xml
+[   71.706862] servicemanager: getDeviceHalManifest: Successfully processed VINTF information
+[   71.707942] servicemanager: getFrameworkHalManifest: Reading VINTF information.
+[   71.748029] EXT4-fs (vdc9): recovery complete
+[   71.755890] EXT4-fs (vdc9): mounted filesystem with ordered data mode. Opts: errors=remount-ro
+[   71.760325] init: [libfs_mgr] check_fs(): mount(/dev/block/bootdevice/by-name/persist,/mnt/vendor/persist,ext4)=0: Success
+[   71.870271] servicemanager: Loaded APEX Infos from /bootstrap-apex/apex-info-list.xml
+[   71.900291] servicemanager: getFrameworkHalManifest: Successfully processed VINTF information
+[   71.930749] EXT4-fs (vdc9): errors=remount-ro for active namespaces on umount 0
+[   71.943149] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Found android.system.vold.IVold/default in framework VINTF manifest.
+[   71.970442] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Found android.system.vold.IVold/default in framework VINTF manifest.
+[   72.288329] init: [libfs_mgr] umount_retry(): unmount(/mnt/vendor/persist) succeeded
+[   74.194825] e2fsck: e2fsck 1.47.2 (1-Jan-2025)
+[   74.330037] e2fsck: Pass 1: Checking inodes, blocks, and sizes
+[   74.399640] e2fsck: Pass 2: Checking directory structure
+[   74.540605] e2fsck: Pass 3: Checking directory connectivity
+[   74.543004] e2fsck: Pass 4: Checking reference counts
+[   74.543835] e2fsck: Pass 5: Checking group summary information
+[   75.224621] e2fsck: /dev/block/bootdevice/by-name/persist: 17/2048 files (5.9% non-contiguous), 1201/2048 blocks
+[   75.445040] init: [libfs_mgr] fsck on /mnt/vendor/persist took 3998ms
+[   75.957657] EXT4-fs (vdc9): mounted filesystem with ordered data mode. Opts: barrier=1
+[   75.986932] init: [libfs_mgr] __mount(source=/dev/block/bootdevice/by-name/persist,target=/mnt/vendor/persist,type=ext4)=0: Success
+[   76.597212] init: Command 'mount_all /vendor/etc/fstab.qcom --early' action=fs (/vendor/etc/init/hw/init.target.rc:171) took 13220ms and succeeded
+[   76.661454] init: Service 'vendor.qseecomd' (pid 398) exited with status 255
+[   76.686210] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 398) process group...
+[   76.796231] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_398
+[   78.336927] init: starting service 'vendor.qseecomd'...
+[   78.405211] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_428
+[   78.824115] init: ... started service 'vendor.qseecomd' has pid 428
+[   79.043974] init: Command 'chmod 0771 /mnt/vendor/persist' action=fs (/vendor/etc/init/hw/init.target.rc:173) took 154ms and succeeded
+[   80.510553] init: ... started service 'exec 4 (/system/bin/vdc checkpoint markBootAttempt)' has pid 430
+[   80.526875] init: SVC_EXEC service 'exec 4 (/system/bin/vdc checkpoint markBootAttempt)' pid 430 (uid 1000 gid 1000+0 context default) started; waiting...
+[   80.572843] init: Command 'exec - system system -- /system/bin/vdc checkpoint markBootAttempt' action=post-fs (/system/etc/init/hw/init.rc:605) took 465ms and succeeded
+[   84.633518] cutils-trace: Error opening trace file: No such file or directory (2)
+[   84.817055] libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[   84.840566] vdc: Waited 0ms for vold
+[   84.877119] init: Service 'vendor.qseecomd' (pid 428) exited with status 255
+[   84.878892] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 428) process group...
+[   84.912392] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_428
+[   85.014028] init: starting service 'vendor.qseecomd'...
+[   85.141198] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_434
+[   85.457621] init: ... started service 'vendor.qseecomd' has pid 434
+[   85.525253] init: Service 'exec 4 (/system/bin/vdc checkpoint markBootAttempt)' (pid 430) exited with status 0 waiting took 5.221000 seconds
+[   85.532241] init: Sending SIGKILL to service 'exec 4 (/system/bin/vdc checkpoint markBootAttempt)' (pid 430) process group...
+[   85.613423] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_430
+[   86.319007] selinux: SELinux:  Could not stat /sys/kernel/debug: No such file or directory.
+[   86.337961] init: Command 'restorecon --recursive --cross-filesystems /sys/kernel/debug' action=post-fs (/system/etc/init/hw/init.rc:617) took 75ms and succeeded
+[   86.457964] init: Command 'chmod 0770 /cache' action=post-fs (/system/etc/init/hw/init.rc:621) took 58ms and succeeded
+[   87.386576] selinux: SELinux: Skipping restorecon on directory(/cache)
+[   87.387947] init: Command 'restorecon_recursive /cache' action=post-fs (/system/etc/init/hw/init.rc:623) took 927ms and succeeded
+[   87.629626] selinux: SELinux: Skipping restorecon on directory(/metadata)
+[   87.805440] selinux: SELinux: Skipping restorecon on directory(/metadata/apex)
+[   90.870574] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_437
+[   91.724428] init: ... started service 'vendor.qseecomd' has pid 437
+[   93.144259] init: Service 'system_aconfigd_platform_init' (pid 435) exited with status 0 waiting took 5.164000 seconds
+[   93.148909] init: Sending SIGKILL to service 'system_aconfigd_platform_init' (pid 435) process group...
+[   93.172385] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_435
+[   93.281818] init: processing action (post-fs) from (/system/etc/init/atrace_userdebug.rc:7)
+[   93.393852] init: processing action (post-fs) from (/system/etc/init/gsid.rc:8)
+[   93.460739] init: processing action (late-fs) from (/system/etc/init/hw/init.rc:684)
+[   93.530011] init: starting service 'system_suspend'...
+[   93.599010] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_438
+[   95.716960] EXT4-fs (vdc4): mounted filesystem with ordered data mode. Opts: errors=remount-ro
+[   95.865518] EXT4-fs (vdc4): errors=remount-ro for active namespaces on umount 0
+[   95.980630] init: [libfs_mgr] umount_retry(): unmount(/data) succeeded
+[   95.997964] init: [libfs_mgr] Running /system/bin/e2fsck on /dev/block/vdc4
+[   96.697832] servicemanager: Caller(pid=438,uid=1000,sid=u:r:system_suspend:s0) Found android.system.suspend.ISystemSuspend/default in framework VINTF manifest.
+[   98.690887] type=1400 audit(98.650:7): avc:  denied  { read } for  comm="e2fsck" name="vdc4" dev="tmpfs" ino=1183 scontext=u:r:fsck:s0 tcontext=u:object_r:vd_device:s0 tclass=blk_file permissive=1
+[   98.699688] type=1400 audit(98.660:8): avc:  denied  { open } for  comm="e2fsck" path="/dev/block/vdc4" dev="tmpfs" ino=1183 scontext=u:r:fsck:s0 tcontext=u:object_r:vd_device:s0 tclass=blk_file permissive=1
+[   98.704048] type=1400 audit(98.670:9): avc:  denied  { write } for  comm="e2fsck" name="vdc4" dev="tmpfs" ino=1183 scontext=u:r:fsck:s0 tcontext=u:object_r:vd_device:s0 tclass=blk_file permissive=1
+[   98.713341] type=1400 audit(98.690:10): avc:  denied  { ioctl } for  comm="e2fsck" path="/dev/block/vdc4" dev="tmpfs" ino=1183 ioctlcmd=0x127c scontext=u:r:fsck:s0 tcontext=u:object_r:vd_device:s0 tclass=blk_file permissive=1
+[   98.765716] e2fsck: /dev/block/bootdevice/by-name/userdata: clean, 12/65536 files, 8300/65536 blocks
+[   98.905843] init: [libfs_mgr] fsck on /data took 3696ms
+[   99.425168] EXT4-fs (vdc4): mounting with "discard" option, but the device does not support discard
+[   99.425627] EXT4-fs (vdc4): mounted filesystem with ordered data mode. Opts: discard
+[   99.438750] init: [libfs_mgr] __mount(source=/dev/block/bootdevice/by-name/userdata,target=/data,type=ext4)=0: Success
+[   99.929939] init: Command 'mount_all /vendor/etc/fstab.qcom --late' action=late-fs (/vendor/etc/init/hw/init.target.rc:198) took 4869ms and succeeded
+[   99.965941] init: starting service 'vendor.qseecomd'...
+[  100.121754] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_458
+[  100.788986] init: ... started service 'vendor.qseecomd' has pid 458
+[  100.975393] init: processing action (late-fs) from (/vendor/etc/init/android.hardware.power-service.lineage-libperfmgr.rc:7)
+[  101.079924] init: starting service 'vendor.power-hal-aidl'...
+[  101.177718] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_459
+[  101.787608] init: ... started service 'vendor.power-hal-aidl' has pid 459
+[  101.796072] init: Command 'start vendor.power-hal-aidl' action=late-fs (/vendor/etc/init/android.hardware.power-service.lineage-libperfmgr.rc:8) took 814ms and succeeded
+[  101.807760] init: processing action (post-fs-data) from (/system/etc/init/hw/init.rc:707)
+[  101.989457] init: starting service 'exec 5 (/system/bin/vdc checkpoint prepareCheckpoint)'...
+[  102.072556] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_460
+[  102.209973] init: ... started service 'exec 5 (/system/bin/vdc checkpoint prepareCheckpoint)' has pid 460
+[  102.243455] init: SVC_EXEC service 'exec 5 (/system/bin/vdc checkpoint prepareCheckpoint)' pid 460 (uid 1000 gid 1000+0 context default) started; waiting...
+[  102.246380] init: Command 'exec - system system -- /system/bin/vdc checkpoint prepareCheckpoint' action=post-fs-data (/system/etc/init/hw/init.rc:710) took 356ms and succeeded
+[  104.597925] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  105.111869] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  105.880592] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  106.136726] init: ... started service 'vendor.qseecomd' has pid 473
+[  106.224608] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  106.285350] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  106.776649] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  106.940085] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  107.057035] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  107.156382] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  107.198410] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  107.233048] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  108.098046] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  108.314033] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  108.354760] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  108.455637] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  108.916311] libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[  108.931767] vdc: Waited 0ms for vold
+[  108.972725] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Could not find android.hardware.boot.IBootControl/default in the VINTF manifest. No alternative instances declared in VINTF.
+[  109.153441] vold: Error getting bootctrl v1.0 module.
+[  109.243349] init: Service 'exec 5 (/system/bin/vdc checkpoint prepareCheckpoint)' (pid 460) exited with status 0 waiting took 7.188000 seconds
+[  109.243669] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  109.247739] init: Sending SIGKILL to service 'exec 5 (/system/bin/vdc checkpoint prepareCheckpoint)' (pid 460) process group...
+[  110.473200] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  110.788556] servicemanager: Caller(pid=459,uid=0,sid=u:r:hal_power_default:s0) Found android.hardware.power.IPower/default in device VINTF manifest.
+[  111.122905] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  111.144084] init: starting service 'vendor.qseecomd'...
+[  111.229008] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_486
+[  111.475097] init: ... started service 'vendor.qseecomd' has pid 486
+[  111.550092] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  111.668987] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  111.828959] init: Command 'mkdir /data/misc 01771 system misc encryption=Require' action=post-fs-data (/system/etc/init/hw/init.rc:744) took 70ms and succeeded
+[  111.898526] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  112.090145] init: Command 'mkdir /data/misc/keystore 0700 keystore keystore' action=post-fs-data (/system/etc/init/hw/init.rc:745) took 123ms and succeeded
+[  112.098534] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  112.147058] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  112.183178] init: Command 'restorecon /data/misc /data/misc/keystore' action=post-fs-data (/system/etc/init/hw/init.rc:747) took 64ms and succeeded
+[  112.244262] init: starting service 'exec 6 (/system/bin/vdc keymaster earlyBootEnded)'...
+[  112.935506] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  113.476303] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  113.910737] libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[  113.913996] vdc: Waited 0ms for vold
+[  113.968072] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  114.071539] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  114.136445] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  115.160021] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  116.162601] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  116.212145] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  116.233480] init: starting service 'vendor.qseecomd'...
+[  116.246096] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  116.258869] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_505
+[  116.446760] init: ... started service 'vendor.qseecomd' has pid 505
+[  116.483436] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  116.497410] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  116.503480] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  116.507652] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  117.027548] init: Service 'vendor.qseecomd' (pid 505) exited with status 255
+[  117.029013] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 505) process group...
+[  117.060604] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_505
+[  117.272957] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  117.300779] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  117.310517] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  117.354403] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  117.474138] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  117.504778] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  117.598375] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  118.357345] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  118.389071] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  118.446450] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  119.556687] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  120.672107] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  121.256654] init: starting service 'vendor.qseecomd'...
+[  121.279528] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_530
+[  121.377026] init: ... started service 'vendor.qseecomd' has pid 530
+[  121.396905] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  121.487547] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  121.529223] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  121.543471] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  121.688140] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  121.696863] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  121.766703] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  121.769026] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  122.165899] init: Service 'vendor.qseecomd' (pid 530) exited with status 255
+[  122.166927] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 530) process group...
+[  122.174582] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_530
+[  122.368204] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  122.513941] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  122.555083] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  122.719031] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  122.749176] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  122.860117] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  123.580430] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  123.626351] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  123.769944] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  124.806460] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  125.913059] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  126.280798] init: starting service 'vendor.qseecomd'...
+[  126.326130] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_546
+[  126.471652] init: ... started service 'vendor.qseecomd' has pid 546
+[  126.675350] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  126.816475] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  126.837100] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  126.850377] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  127.047656] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  127.140486] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  127.205738] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  127.221900] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  127.716109] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  127.718413] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  127.786158] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  127.817421] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  128.208521] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  128.259954] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  128.307792] init: Service 'vendor.qseecomd' (pid 546) exited with status 255
+[  128.308720] init: Sending SIGKILL to service 'vendor.qseecomd' (pid 546) process group...
+[  128.590519] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  128.781863] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  128.884138] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  129.309339] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  130.385588] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  131.309681] init: starting service 'vendor.qseecomd'...
+[  131.334811] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_566
+[  131.404651] init: ... started service 'vendor.qseecomd' has pid 566
+[  131.464100] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  131.496979] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  132.029069] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  132.089161] init: Service 'vendor.hwcomposer-2-4' (pid 494) received SIGSEGV
+[  132.119675] init: Sending SIGKILL to service 'vendor.hwcomposer-2-4' (pid 494) process group...
+[  132.126777] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_494
+[  132.203307] init: Sending SIGKILL to service 'surfaceflinger' (pid 493) process group...
+[  132.304424] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_493
+[  132.365247] init: Command 'restart surfaceflinger' action=onrestart (<Service 'vendor.hwcomposer-2-4' onrestart>:1) took 226ms and succeeded
+[  132.485349] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  132.503000] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  133.210136] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  133.360412] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  133.388535] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  133.417597] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  133.526806] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  133.556341] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  133.600749] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  134.245422] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  134.339468] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  134.565429] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  135.644202] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  136.338851] init: starting service 'vendor.qseecomd'...
+[  136.484992] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_589
+[  136.587627] init: ... started service 'vendor.qseecomd' has pid 589
+[  136.598186] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  136.615628] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  136.668363] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  136.707522] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  137.406392] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  137.560175] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  137.592541] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  137.620589] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  137.707972] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  137.719199] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  137.755598] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  137.760250] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  138.126037] init: Service 'vendor.qseecomd' (pid 589) exited with status 255
+[  138.422990] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  138.464254] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  138.730080] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  138.739810] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  138.800084] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  139.439077] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  139.494497] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  139.754228] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  140.796439] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  141.496517] init: starting service 'vendor.qseecomd'...
+[  141.637260] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_612
+[  141.837444] init: ... started service 'vendor.qseecomd' has pid 612
+[  141.850217] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  141.981197] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  142.061627] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  142.087836] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  142.546502] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  142.607203] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  142.636007] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  142.670888] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  142.963025] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  142.972415] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  143.019450] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  143.046748] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  143.263606] init: Service 'vendor.qseecomd' (pid 612) exited with status 255
+[  143.580596] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  143.659985] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  143.992554] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  144.017634] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  144.156110] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  144.613892] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  144.728046] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  145.108654] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  146.238871] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  146.689772] init: starting service 'vendor.qseecomd'...
+[  146.840560] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_629
+[  146.965395] init: ... started service 'vendor.qseecomd' has pid 629
+[  146.982775] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  147.010245] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  147.348140] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  147.447016] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  147.891873] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  147.944637] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  148.015574] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  148.028413] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  148.092943] init: Service 'vendor.hwcomposer-2-4' (pid 572) received SIGSEGV
+[  148.097231] init: Sending SIGKILL to service 'vendor.hwcomposer-2-4' (pid 572) process group...
+[  148.465626] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  148.473200] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  148.920309] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  148.956838] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  149.490486] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  149.508501] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  149.905639] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  149.946625] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  149.966510] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  150.080274] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  150.529536] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  151.590494] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  151.831977] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  151.946735] init: starting service 'vendor.qseecomd'...
+[  152.294041] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_652
+[  152.688032] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  152.770787] init: ... started service 'vendor.qseecomd' has pid 652
+[  152.849005] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  152.907968] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  152.934115] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  152.990453] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  153.180271] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  153.258492] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  153.299954] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  153.679431] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  153.773450] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  153.780311] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  153.809213] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  153.819090] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  154.356517] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  154.617107] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  154.857663] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  154.883266] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  155.023057] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  155.440984] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  155.938616] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  157.005858] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  157.014578] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  157.099117] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  157.113532] init: starting service 'vendor.qseecomd'...
+[  157.146484] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_679
+[  157.254953] init: ... started service 'vendor.qseecomd' has pid 679
+[  157.679125] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  158.066140] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  158.096920] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  158.099758] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  158.134553] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  158.149161] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  158.625094] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  158.687589] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  158.705701] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  158.739640] init: Service 'vendor.qseecomd' (pid 679) exited with status 255
+[  159.252747] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  159.258891] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  159.286523] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  159.650718] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  159.704898] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  160.298913] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  160.393976] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  160.487451] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  161.445372] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  162.179857] init: starting service 'vendor.qseecomd'...
+[  162.227837] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_693
+[  162.314777] init: ... started service 'vendor.qseecomd' has pid 693
+[  162.467935] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  162.525840] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  162.640750] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  163.072831] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  163.573191] init: Control message: Could not find 'android.hardware.keymaster@4.0::IKeymasterDevice/default' for ctl.interface_start from pid: 379 (/system/system_ext/bin/hwservicemanager)
+[  163.635378] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  163.725892] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  163.782387] init: Control message: Could not find 'aidl/android.security.maintenance' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  163.810338] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  163.984044] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  164.104754] init: Control message: Could not find 'aidl/SurfaceFlingerAIDL' for ctl.interface_start from pid: 378 (/system/bin/servicemanager)
+[  164.158112] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  164.526092] init: Service 'vendor.qseecomd' (pid 693) exited with status 255
+[  164.770238] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  164.779093] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  164.848401] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  165.036100] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Since 'SurfaceFlingerAIDL' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  165.167757] servicemanager: Caller(pid=395,uid=1003,sid=u:r:bootanim:s0) Tried to start aidl service SurfaceFlingerAIDL as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[  165.796933] libbinder.ServiceManagerCppClient: Waited one second for android.security.maintenance (is service started? Number of threads started in the threadpool: 17. Are binder threads started and available?)
+[  165.867425] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Since 'android.security.maintenance' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  166.047107] servicemanager: Caller(pid=401,uid=0,sid=u:r:vold:s0) Tried to start aidl service android.security.maintenance as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.

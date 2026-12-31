@@ -1,0 +1,14 @@
+== S1 static firmware manifest: 4 files ==
+boot.img                                         android-boot-v2        67108864 B  kernel 19559877 B gzip->50749464 B; ramdisk 1609304 B gzip->3585792 B cpio(12); dtb_size=0
+dtbo.img                                         android-dtbo-table     25165824 B  1 overlay(s): 0=IDP
+vbmeta.img                                       avb-vbmeta                65536 B  SHA256_RSA4096 rollback=0 flags=0x3 (HASHTREE_DISABLED,VERIFICATION_DISABLED) rollback_loc=0 release='avbtool 1.4.0' descriptors=14
+vbmetabak.img                                    avb-vbmeta                65536 B  SHA256_RSA2048 rollback=0 flags=0x0 (none) rollback_loc=0 release='avbtool 1.1.0' descriptors=6
+
+manifest: <private-dump>/s1-boot2/manifest.json
+table:    <private-dump>/s1-boot2/manifest.tsv
+
+BOOT: Android 17.0.0 (2026-12), page=4096, kernel_addr=0x8000, ramdisk_addr=0x1000000
+KERNEL: gzip -> 50749464 B; ARM64 Image header={'text_offset': '0x80000', 'image_size': '0x3401000', 'flags': '0xa', 'magic': 'ARMd'}
+IKCONFIG: Linux/arm64 4.14.357-openela Kernel Configuration (157985 B, sha256=db5d2a36f04ec317...) selected={'CONFIG_ARM64_PAGE_SHIFT': '12', 'CONFIG_SMP': 'y', 'CONFIG_IKCONFIG': 'y', 'CONFIG_ARCH_QCOM': 'y', 'CONFIG_ARM64_VA_BITS': '39', 'CONFIG_NR_CPUS': '8', 'CONFIG_HZ': '100', 'CONFIG_CMDLINE': '"cgroup_disable=pressure"', 'CONFIG_SERIAL_MSM_GENI': 'y', 'CONFIG_ARM_ARCH_TIMER': 'y', 'CONFIG_ARM_GIC_V3': 'y', 'CONFIG_ARM_PSCI_FW': 'y', 'CONFIG_DEBUG_INFO': 'y', 'CONFIG_SECURITY_SELINUX': 'y'}
+RAMDISK: gzip -> 3585792 B cpio_entries=12
+DTBO: 1 overlays: IDP

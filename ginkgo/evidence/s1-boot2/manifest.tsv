@@ -1,0 +1,5 @@
+#name	format	size	sha256	summary
+boot.img	android-boot-v2	67108864	305239e9ae286966e8a5164ea13ace3d7192159f088058fed8416be37a83e348	kernel 19559877 B gzip->50749464 B; ramdisk 1609304 B gzip->3585792 B cpio(12); dtb_size=0
+dtbo.img	android-dtbo-table	25165824	e4e8c2af0d0be81c8908af127d008982b271a60a37b20582b547eab7aa45ab46	1 overlay(s): 0=IDP
+vbmeta.img	avb-vbmeta	65536	083a32f1944a4b56a9474fe22d867dfa1fcc968fe180698503c5c88ff813e4c4	SHA256_RSA4096 rollback=0 flags=0x3 (HASHTREE_DISABLED,VERIFICATION_DISABLED) rollback_loc=0 release='avbtool 1.4.0' descriptors=14
+vbmetabak.img	avb-vbmeta	65536	8ba9f57e02ad85c7382c0ddc51f00538361938d206ec2b891355266237c4598d	SHA256_RSA2048 rollback=0 flags=0x0 (none) rollback_loc=0 release='avbtool 1.1.0' descriptors=6

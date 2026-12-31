@@ -1,0 +1,116 @@
+# Real LineageOS 24 ginkgo Android boot on the QEMU ginkgo machine (run gpu55)
+# Source: live guest /data/ginkgo-debug snapshot after boot + Launcher launch.
+# Build uses the debug kernel plus local debug system/vendor qcow2 overlays;
+# see ginkgo/emulator/DEBUG-PATCHES.md. Guest UI was resized at runtime with
+# `wm size 540x960` / `wm density 220` to speed software rendering under TCG.
+
+
+===== state-home.txt =====
+=== time Wed Dec 30 00:44:09 GMT 2026
+boot_completed=1
+ce_available=true
+installd=running
+zygote=running
+surfaceflinger=running
+
+
+===== wait-services.out =====
+try=1 activity=[Service activity: found] settings=[Service settings: found] window=[Service window: found]
+wait_services rc=0 Wed Dec 30 00:17:34 GMT 2026
+
+
+===== home-provision.out =====
+=== provision + display Wed Dec 30 00:20:51 GMT 2026
+wm size now: Physical size: 1080x1920
+Override size: 540x960
+wm density now: Physical density: 440
+Override density: 220
+
+
+===== retry-start.out =====
+Starting: Intent { cmp=com.android.launcher3/.uioverrides.QuickstepLauncher }
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: com.android.launcher3/.uioverrides.QuickstepLauncher
+WaitTime: 9808
+Complete
+try=1 rc=0 cmd=am start -W -n com.android.launcher3/.uioverrides.QuickstepLauncher
+
+
+===== screencap-home1.out =====
+rc=0 end=Wed Dec 30 00:39:20 GMT 2026
+-rw------- 1 root root 214393 2026-12-30 00:39 /data/ginkgo-debug/screen-home1.png
+
+
+===== screencap-home2.out =====
+Terminated 
+rc=124 end=Wed Dec 30 00:52:24 GMT 2026
+-rw------- 1 root root 238257 2026-12-30 00:50 /data/ginkgo-debug/screen-home2.png
+
+
+===== capture-done.txt =====
+capture done Wed Dec 30 00:52:44 GMT 2026
+
+
+===== user-home.txt (selected lines) =====
+  UserInfo{0:null:4c13} serialNo=0 isPrimary=true
+    State: RUNNING_UNLOCKED
+  Started users state: [0=RUNNING_UNLOCKED]
+
+
+===== activity-home.txt (selected lines) =====
+  * Task{5bcd51a #26 type=standard I=com.android.launcher3/.uioverrides.QuickstepLauncher U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    mLastPausedActivity: ActivityRecord{56661957 u0 com.android.launcher3/.uioverrides.QuickstepLauncher t26}
+    topResumedActivity=ActivityRecord{56661957 u0 com.android.launcher3/.uioverrides.QuickstepLauncher t26}
+    * Hist  #0: ActivityRecord{56661957 u0 com.android.launcher3/.uioverrides.QuickstepLauncher t26}
+      rootOfTask=true task=Task{5bcd51a #26 type=standard I=com.android.launcher3/.uioverrides.QuickstepLauncher}
+      state=RESUMED finishing=false
+      mVisibleRequested=true mVisible=true mClientVisible=true reportedDrawn=true reportedVisible=true
+      mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true)
+      startingData=null firstWindowDrawn=true
+      nowVisible=true lastVisibleTime=-13m36s966ms
+  * Task{31bf69 #24 type=home U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    * Task{bae8df0 #25 type=home A=1000:com.android.wizard nonResizable U=0 rootTaskId=24 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+      * Hist  #0: ActivityRecord{118552115 u0 org.lineageos.setupwizard/.SetupWizardActivity t25}
+        rootOfTask=true task=Task{bae8df0 #25 type=home A=1000:com.android.wizard nonResizable}
+  * Task{4cdd209 #3 name=Bubbles type=undefined U=0 visible=false visibleRequested=false mode=multi-window translucent=true sz=1}
+    * Task{13c3e7a #0 name=Bubbles-visibility-barrier type=undefined U=0 rootTaskId=3 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
+  * Task{d975c0e #4 name=SplitRoot type=undefined U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=2}
+    * Task{12d443c #6 name=side type=undefined U=0 rootTaskId=4 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
+    * Task{852a62f #5 name=main type=undefined U=0 rootTaskId=4 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
+  * Task{c1d553a #27 type=recents I=com.android.launcher3/com.android.quickstep.RecentsActivity U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    * Hist  #0: ActivityRecord{70288485 u0 com.android.launcher3/com.android.quickstep.RecentsActivity t27}
+      rootOfTask=true task=Task{c1d553a #27 type=recents I=com.android.launcher3/com.android.quickstep.RecentsActivity}
+    Resumed: ActivityRecord{56661957 u0 com.android.launcher3/.uioverrides.QuickstepLauncher t26}
+  ResumedActivity: ActivityRecord{56661957 u0 com.android.launcher3/.uioverrides.QuickstepLauncher t26}
+  topDisplayFocusedRootTask=Task{5bcd51a #26 type=standard I=com.android.launcher3/.uioverrides.QuickstepLauncher}
+  deepestLastOrientationSource=ActivityRecord{56661957 u0 com.android.launcher3/.uioverrides.QuickstepLauncher t26}
+  mImeParent=ActivityRecord{56661957 u0 com.android.launcher3/.uioverrides.QuickstepLauncher t26}
+  mFocusedApp=ActivityRecord{56661957 u0 com.android.launcher3/.uioverrides.QuickstepLauncher t26}
+      mPreferredTopFocusableRootTask=Task{5bcd51a #26 type=standard I=com.android.launcher3/.uioverrides.QuickstepLauncher}
+      mLastFocusedRootTask=Task{5bcd51a #26 type=standard I=com.android.launcher3/.uioverrides.QuickstepLauncher}
+
+
+===== window-home.txt (window stack) =====
+  Window #0 Window{c43d707 u0 ScreenDecorOverlayBottom}:
+  Window #1 Window{aad5d6c u0 ScreenDecorOverlay}:
+  Window #2 Window{60a801 u0 DisplayBackGestureHandler 0}:
+  Window #3 Window{1f1f19 u0 Taskbar}:
+  Window #4 Window{b459b7f u0 NotificationShade}:
+  Window #5 Window{276e19f u0 StatusBar}:
+  Window #6 Window{36ffa3 u0 ShellDropTarget}:
+  Window #7 Window{e2951ce u0 InputMethod}:
+  Window #8 Window{b5f141d u0 com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}:
+  Window #9 Window{8d5f974 u0 com.android.launcher3/com.android.quickstep.RecentsActivity}:
+  Window #10 Window{b03b3b3 u0 com.android.systemui.wallpapers.ImageWallpaper}:
+  mTopFocusedDisplayId=0
+
+
+===== props.txt (selected properties) =====
+[dalvik.vm.finalizer-timeout-ms]: [900000]
+[dalvik.vm.thread-suspend-timeout-ms]: [900000]
+[debug.sf.nobootanimation]: [1]
+[ro.hardware.egl]: [angle]
+[ro.hardware.gralloc]: [default]
+[ro.hardware.vulkan]: [swiftshader]
+[ro.hw_timeout_multiplier]: [100]

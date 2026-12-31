@@ -1,0 +1,8 @@
+build/
+*.o
+*.bin
+*.lst
+__pycache__/
+*.wav
+ginkgo/emulator/build/
+ginkgo/emulator/vnc/ginkgo-fbstream
